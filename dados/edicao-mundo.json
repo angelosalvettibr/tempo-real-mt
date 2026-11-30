@@ -1,22 +1,31 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-11-30T00:03:09.949Z",
+  "gerado": "2026-11-30T21:15:36.375Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 41,
-    "fonteLivre": 19,
-    "confirmadas": 0,
+    "pauta": 46,
+    "fonteLivre": 44,
+    "confirmadas": 4,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 11
+    "semFonte": 4
   },
   "fontes": {
-    "checadas": 30,
-    "responderam": 24,
-    "entregando": 9,
-    "itens": 60,
+    "checadas": 29,
+    "responderam": 23,
+    "entregando": 13,
+    "itens": 90,
     "lista": [
+      {
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "folhamundo",
@@ -36,10 +45,10 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 11,
+        "tipo": "livre",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
+        "itens": 12,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -48,7 +57,7 @@
         "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 7,
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,15 +75,33 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 5,
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "livre",
-        "id": "nasa",
-        "nome": "NASA",
+        "id": "conversation",
+        "nome": "The Conversation",
+        "itens": 6,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "onu",
+        "nome": "ONU News",
+        "itens": 4,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -84,16 +111,25 @@
         "tipo": "livre",
         "id": "globalvoices-en",
         "nome": "Global Voices (EN)",
-        "itens": 2,
+        "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
-        "itens": 2,
+        "id": "usgs",
+        "nome": "USGS",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
+        "itens": 1,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -108,54 +144,18 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 406"
-      },
-      {
-        "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "livre",
         "id": "wikinews-es",
         "nome": "Wikinoticias",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
+      },
+      {
+        "tipo": "livre",
+        "id": "nasa",
+        "nome": "NASA",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -244,8 +244,8 @@
       },
       {
         "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -262,8 +262,8 @@
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
+        "id": "oms-news",
+        "nome": "OMS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -277,15 +277,6 @@
         "ok": false,
         "respondeu": true,
         "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
       }
     ]
   },
@@ -294,70 +285,18 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "O que está em jogo para brasileiros na eleição da Espanha",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 4,
-      "tambemEm": [
-        "© Francisco Seco / AP Photo",
-        "BBC Brasil",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 4,
-      "tambemEm": [
-        "© Francisco Seco / AP Photo",
-        "BBC Brasil",
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Espanha registra mobilização recorde em eleição legislativa decisiva para Pedro Sánchez",
-      "veiculo": "© Francisco Seco / AP Photo",
+      "titulo": "Espanha: eventual entrada da extrema-direita no governo não assusta Bruxelas",
+      "veiculo": "Euronews",
       "editoria": "internacional",
       "quentura": 3,
       "tambemEm": [
-        "Folha Mundo",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Direita vence eleição na Espanha e poderá governar com ultradireita fortalecida",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
         "BBC Brasil",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Eleição na Espanha tem comparecimento recorde: quem se beneficia?",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "© Francisco Seco / AP Photo",
         "Folha Mundo"
       ]
     },
     {
-      "titulo": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "Folha Mundo",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
-      "veiculo": "BBC Brasil",
+      "titulo": "Entenda por que a eurodeputada franco-palestina Rima Hassan foi condenada à prisão por apologia ao terrorismo",
+      "veiculo": "© AP Photo/Pascal Bastien",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -365,26 +304,8 @@
       ]
     },
     {
-      "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "'Profundas divergências': reunião entre Netanyahu e Eisenkot confirma impasse na formação do governo",
-      "veiculo": "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+      "titulo": "Em visita de Estado à China, Kim Jong-un deve abordar programa nuclear norte-coreano",
+      "veiculo": "KCNA via KNS via AP - Korean Central News Agency",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -392,12 +313,12 @@
       ]
     },
     {
-      "titulo": "Eisenkot esfria perspectiva de governo com Netanyahu após reunião",
+      "titulo": "Kim Jong-un fará visita de Estado à China antes de possível retomada de diálogo com Trump",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg"
+        "KCNA via KNS via AP - Korean Central News Agency"
       ]
     }
   ]
