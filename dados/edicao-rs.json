@@ -1,26 +1,35 @@
 {
   "uf": "rs",
   "estado": "Rio Grande do Sul",
-  "gerado": "2026-11-30T21:20:12.883Z",
+  "gerado": "2026-12-01T10:47:36.923Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 114,
-    "fonteLivre": 52,
+    "pauta": 130,
+    "fonteLivre": 51,
     "confirmadas": 16,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 75
+    "semFonte": 90
   },
   "fontes": {
     "checadas": 42,
     "responderam": 23,
     "entregando": 20,
-    "itens": 166,
+    "itens": 181,
     "lista": [
       {
         "tipo": "pauta",
         "id": "g1rs",
         "nome": "g1 RS",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "gn-rs-pelotas",
+        "nome": "Pelotas",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -55,6 +64,24 @@
       },
       {
         "tipo": "pauta",
+        "id": "gn-rs",
+        "nome": "Rio Grande do Sul",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "gn-rs-canoas",
+        "nome": "Canoas",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
         "id": "gn-rs-santamaria",
         "nome": "Santa Maria",
         "itens": 12,
@@ -82,15 +109,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs",
-        "nome": "Rio Grande do Sul",
-        "itens": 11,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "sul21",
         "nome": "Sul21",
         "itens": 10,
@@ -102,15 +120,6 @@
         "tipo": "assessoria",
         "id": "poa",
         "nome": "Prefeitura de Porto Alegre",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gn-rs-canoas",
-        "nome": "Canoas",
         "itens": 9,
         "ok": true,
         "respondeu": true,
@@ -145,6 +154,15 @@
       },
       {
         "tipo": "assessoria",
+        "id": "sema-rs",
+        "nome": "Sema-RS",
+        "itens": 6,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "assessoria",
         "id": "seapi-rs",
         "nome": "Agricultura RS",
         "itens": 5,
@@ -154,18 +172,9 @@
       },
       {
         "tipo": "assessoria",
-        "id": "ssp-rs",
-        "nome": "Secretaria de Segurança do RS",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
         "id": "educacao-rs",
         "nome": "Secretaria de Educação do RS",
-        "itens": 4,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -183,15 +192,6 @@
         "tipo": "assessoria",
         "id": "mprs",
         "nome": "MPRS",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "sema-rs",
-        "nome": "Sema-RS",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -217,15 +217,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "matinal",
-        "nome": "Matinal",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 403"
-      },
-      {
-        "tipo": "pauta",
         "id": "correiodopovo",
         "nome": "Correio do Povo",
         "itens": 0,
@@ -235,12 +226,12 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs-pelotas",
-        "nome": "Pelotas",
+        "id": "matinal",
+        "nome": "Matinal",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 429"
+        "erro": "HTTP 403"
       },
       {
         "tipo": "pauta",
@@ -352,6 +343,15 @@
       },
       {
         "tipo": "assessoria",
+        "id": "ssp-rs",
+        "nome": "Secretaria de Segurança do RS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
+      },
+      {
+        "tipo": "assessoria",
         "id": "tce-rs",
         "nome": "TCE-RS",
         "itens": 0,
@@ -411,32 +411,161 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Risco de rebaixamento tem Inter com 85% e Grêmio com 53%",
-      "veiculo": "Correio do Povo",
+      "titulo": "Professor de ballet é encontrado morto em Porto Alegre; polícia investiga",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 7,
+      "tambemEm": [
+        "G1",
+        "CNN Brasil",
+        "Sul 21"
+      ]
+    },
+    {
+      "titulo": "Professor de ballet é encontrado morto em Porto Alegre; polícia investiga",
+      "veiculo": "G1",
+      "editoria": "regional",
+      "quentura": 7,
+      "tambemEm": [
+        "g1 RS",
+        "CNN Brasil",
+        "Sul 21"
+      ]
+    },
+    {
+      "titulo": "Professor de ballet é encontrado morto em Porto Alegre; polícia investiga",
+      "veiculo": "CNN Brasil",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "g1 RS",
+        "G1",
+        "Sul 21"
+      ]
+    },
+    {
+      "titulo": "Professor de ballet é encontrado morto em Porto Alegre; polícia investiga",
+      "veiculo": "CNN Brasil",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "g1 RS",
+        "G1",
+        "Sul 21"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Santa Maria atrasa salários do prefeito, vice e secretários",
+      "veiculo": "Sistema Província de Comunicação",
+      "editoria": "regional",
       "quentura": 4,
       "tambemEm": [
-        "Agrolink",
+        "Prefeitura Municipal de Botucatu",
+        "Diário de Santa Maria",
+        "Real News"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Caxias do Sul anuncia redução de 50 cargos de confiança a partir desta terça",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "Jornal do Comércio",
+        "Estratégia Concursos",
+        "Rádio Solaris"
+      ]
+    },
+    {
+      "titulo": "Professor de balé é encontrado morto em escola na Cidade Baixa; polícia investiga",
+      "veiculo": "GZH",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "G1",
+        "CNN Brasil"
+      ]
+    },
+    {
+      "titulo": "Polícia indicia homem por xenofobia e injúria racial contra juiz sergipano em restaurante de Porto Alegre",
+      "veiculo": "GZH",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "G1",
+        "CNN Brasil"
+      ]
+    },
+    {
+      "titulo": "Governo Federal assina contratação de 215 novas moradias para comunidades quilombolas no Maranhão e no Rio Grande do Sul",
+      "veiculo": "www.gov.br",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "Notícias - Canção Nova",
+        "Gazeta do Povo",
+        "UERGS - Universidade Estadual do Rio Grande do Sul"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Caxias do Sul anuncia corte de CCs para reduzir custos",
+      "veiculo": "Jornal do Comércio",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "GZH",
+        "Estratégia Concursos",
+        "Rádio Solaris"
+      ]
+    },
+    {
+      "titulo": "A segunda cidade mais competitiva do Rio Grande do Sul, atrás só de Porto Alegre, reúne mais de 30 grupos étnicos e é Capital Nacional das Etnias por lei",
+      "veiculo": "Canal Rural",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "Notícias - Canção Nova",
+        "Gazeta do Povo",
+        "UERGS - Universidade Estadual do Rio Grande do Sul"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Caxias anuncia desligamento de 50 CCs a partir desta terça (1º)",
+      "veiculo": "Rádio Solaris",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Jornal do Comércio",
         "GZH"
       ]
     },
     {
-      "titulo": "Noroeste gaúcho tem risco de temporal severo com granizo e vendaval na terça (1/12)",
-      "veiculo": "Agrolink",
+      "titulo": "Poucas horas após posse de Bárbara Penna, Giovane Byl retoma mandato na Câmara de Porto Alegre",
+      "veiculo": "Sul21",
       "editoria": "regional",
-      "quentura": 3,
+      "quentura": 2,
       "tambemEm": [
-        "Instagram",
-        "Correio do Povo"
+        "Jornal do Comércio"
       ]
     },
     {
-      "titulo": "Após Justiça afastar Giovane Byl, Bárbara Penna assume como suplente na Câmara de Porto Alegre",
-      "veiculo": "GZH",
+      "titulo": "Aprovada Prefeitura de Caxias do Sul - RS: Sara Yamada",
+      "veiculo": "Estratégia Concursos",
       "editoria": "regional",
-      "quentura": 3,
+      "quentura": 2,
       "tambemEm": [
-        "Sul21",
-        "Jornal do Comércio"
+        "Jornal do Comércio",
+        "GZH"
+      ]
+    },
+    {
+      "titulo": "Parada LGBT de Pelotas chega a 25ª edição em 2026; Banda Dejavu está entre os destaques",
+      "veiculo": "Rádio Acústica FM",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "GZH",
+        "radiocom.org.br"
       ]
     },
     {
@@ -449,126 +578,23 @@
       ]
     },
     {
-      "titulo": "Veja do que o Grêmio precisa para escapar do rebaixamento na última rodada do Brasileirão",
-      "veiculo": "GZH",
-      "quentura": 2,
-      "tambemEm": [
-        "Correio do Povo"
-      ]
-    },
-    {
-      "titulo": "Inter vence o Bragantino e terá duelo decisivo com o Cruzeiro para escapar do rebaixamento",
-      "veiculo": "GZH",
-      "quentura": 2,
-      "tambemEm": [
-        "Correio do Povo"
-      ]
-    },
-    {
-      "titulo": "O que o Inter precisa na última rodada do Brasileirão para escapar do rebaixamento",
-      "veiculo": "Correio do Povo",
-      "quentura": 2,
-      "tambemEm": [
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Prefeitura de Nova Santa Rita RS abre processo seletivo para monitor social",
-      "veiculo": "Qconcursos Folha Dirigida",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Notícias da Aldeia"
-      ]
-    },
-    {
-      "titulo": "Prefeitura de Nova Santa Rita RS abre processo seletivo para monitor social",
-      "veiculo": "Qconcursos Folha Dirigida",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Notícias da Aldeia"
-      ]
-    },
-    {
-      "titulo": "Porto Alegre: Bárbara Penna assume cadeira de Giovane Byl, afastado por decisão judicial",
-      "veiculo": "Sul21",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Câmara aprova empréstimo de R$ 7,2 milhões para renovar frota da Codeca em Caxias",
-      "veiculo": "Rádio Solaris",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Câmara de Caxias do Sul aprova empréstimo de R$ 7,2 milhões para a Codeca",
+      "titulo": "Com trio elétrico e Banda Dejavu, Parada LGBT de Pelotas chega a 25ª edição em 2026",
       "veiculo": "GZH",
       "editoria": "regional",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
-        "Rádio Solaris"
+        "radiocom.org.br",
+        "Rádio Acústica FM"
       ]
     },
     {
-      "titulo": "Erechim participa do II Fórum Estadual de Partilha do Pacto da EJA em Porto Alegre",
-      "veiculo": "Prefeitura de Erechim",
+      "titulo": "Parada da Diversidade chega à 25ª edição com programação especial",
+      "veiculo": "radiocom.org.br",
       "editoria": "regional",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
-        "g1 RS"
-      ]
-    },
-    {
-      "titulo": "Erechim participa do II Fórum Estadual de Partilha do Pacto da EJA em Porto Alegre",
-      "veiculo": "Prefeitura de Erechim",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 RS"
-      ]
-    },
-    {
-      "titulo": "Obras de duplicação vão provocar bloqueio de acesso à RSC-287 em Santa Cruz; veja",
-      "veiculo": "Portal Arauto",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "GAZ"
-      ]
-    },
-    {
-      "titulo": "VÍDEO mostra confronto entre policiais e servidores durante protesto contra reforma da Previdência em São Leopoldo",
-      "veiculo": "g1 RS",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Correio do Povo"
-      ]
-    },
-    {
-      "titulo": "Piscinas públicas de Porto Alegre abrem dia 8 de dezembro; saiba como fazer a carteirinha e conferir horários",
-      "veiculo": "Terra",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Real News"
-      ]
-    },
-    {
-      "titulo": "Acesso da Travessa Dona Leopoldina à RSC-287 terá bloqueio nos próximos dias",
-      "veiculo": "GAZ",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Portal Arauto"
+        "GZH",
+        "Rádio Acústica FM"
       ]
     }
   ]
