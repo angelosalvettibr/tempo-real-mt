@@ -1,26 +1,44 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-01T10:43:09.207Z",
+  "gerado": "2026-12-02T08:47:49.668Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 46,
-    "fonteLivre": 50,
-    "confirmadas": 4,
+    "pauta": 45,
+    "fonteLivre": 68,
+    "confirmadas": 2,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 4
+    "semFonte": 8
   },
   "fontes": {
-    "checadas": 29,
+    "checadas": 30,
     "responderam": 24,
     "entregando": 14,
-    "itens": 96,
+    "itens": 113,
     "lista": [
       {
         "tipo": "pauta",
-        "id": "euronews",
-        "nome": "Euronews",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "onu",
+        "nome": "ONU News",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "conversation",
+        "nome": "The Conversation",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -45,9 +63,9 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
+        "tipo": "resgate",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -66,34 +84,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 7,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
-        "itens": 6,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
-        "itens": 5,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
-        "itens": 5,
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -102,6 +93,15 @@
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
+        "itens": 6,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
         "itens": 5,
         "ok": true,
         "respondeu": true,
@@ -111,16 +111,7 @@
         "tipo": "livre",
         "id": "usgs",
         "nome": "USGS",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
-        "itens": 3,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -129,7 +120,16 @@
         "tipo": "livre",
         "id": "globalvoices-en",
         "nome": "Global Voices (EN)",
-        "itens": 3,
+        "itens": 4,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -153,22 +153,13 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "wikinews-es",
-        "nome": "Wikinoticias",
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 429"
-      },
-      {
-        "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "HTTP 406"
       },
       {
         "tipo": "livre",
@@ -181,8 +172,26 @@
       },
       {
         "tipo": "livre",
+        "id": "wikinews-es",
+        "nome": "Wikinoticias",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
+      },
+      {
+        "tipo": "livre",
         "id": "usgs",
         "nome": "USGS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -199,8 +208,8 @@
       },
       {
         "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -208,8 +217,8 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -244,6 +253,15 @@
       },
       {
         "tipo": "livre",
+        "id": "unicef-br",
+        "nome": "Unicef",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "eeas-pt",
         "nome": "Serviço Diplomático da UE",
         "itens": 0,
@@ -255,15 +273,6 @@
         "tipo": "livre",
         "id": "oms-news",
         "nome": "OMS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "unicef-br",
-        "nome": "Unicef",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -285,39 +294,76 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida'",
+      "titulo": "Warren Buffett, 'sábio' dos investimentos e magnata de hábitos modestos, morre aos 96 anos",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 3,
+      "tambemEm": [
+        "g1 Mundo",
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos",
       "veiculo": "g1 Mundo",
       "editoria": "internacional",
+      "quentura": 3,
+      "tambemEm": [
+        "BBC Brasil",
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Warren Buffett, lenda do investimento, morre aos 96 anos",
+      "veiculo": "Euronews.com",
+      "quentura": 2,
+      "tambemEm": [
+        "BBC Brasil",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Warren Buffett morre aos 96 anos e deixa legado de investimento paciente",
+      "veiculo": "Euronews.com",
+      "quentura": 2,
+      "tambemEm": [
+        "BBC Brasil",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "ONU diz que Israel cometeu crimes de guerra no Líbano; governo contesta",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "AP Photo/Mohammed Zaatari - Mohammed Zaatari"
+      ]
+    },
+    {
+      "titulo": "Morre Michael Caine, o filho de faxineira que ganhou 2 Oscars sem perder o sotaque",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Vídeo. Reino Unido: morre aos 93 anos o actor Michael Caine",
+      "veiculo": "Euronews.com",
       "quentura": 1,
       "tambemEm": [
         "BBC Brasil"
       ]
     },
     {
-      "titulo": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida'",
-      "veiculo": "BBC Brasil",
+      "titulo": "ONU denuncia prováveis ​​crimes de guerra e contra a humanidade cometidos por Israel no Líbano",
+      "veiculo": "AP Photo/Mohammed Zaatari - Mohammed Zaatari",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Estados Unidos: Jensen Huang, da Nvidia, enfrenta Congresso por escândalo de espionagem",
-      "veiculo": "Euronews",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Jensen Huang depõe hoje no Congresso dos EUA em investigação sobre espionagem e desvio de chips",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
+        "Folha Mundo"
       ]
     }
   ]
