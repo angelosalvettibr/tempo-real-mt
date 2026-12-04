@@ -1,21 +1,21 @@
 {
   "uf": "mt",
   "estado": "Mato Grosso",
-  "gerado": "2026-12-03T13:21:54.410Z",
+  "gerado": "2026-12-04T08:38:59.553Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 198,
-    "fonteLivre": 62,
-    "confirmadas": 32,
+    "pauta": 171,
+    "fonteLivre": 68,
+    "confirmadas": 31,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 146
+    "semFonte": 133
   },
   "fontes": {
     "checadas": 51,
-    "responderam": 25,
-    "entregando": 23,
-    "itens": 260,
+    "responderam": 23,
+    "entregando": 21,
+    "itens": 239,
     "lista": [
       {
         "tipo": "assessoria",
@@ -30,6 +30,15 @@
         "tipo": "assessoria",
         "id": "cuiaba",
         "nome": "Prefeitura de Cuiabá",
+        "itens": 15,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "assessoria",
+        "id": "pjc-mt",
+        "nome": "Polícia Judiciária Civil de MT",
         "itens": 15,
         "ok": true,
         "respondeu": true,
@@ -91,33 +100,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-mt-rondonopol",
-        "nome": "Rondonópolis",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gn-mt-cap",
-        "nome": "Cuiabá",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gn-mt-cuiaba",
-        "nome": "Cuiabá",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "gn-mt-varzeagran",
         "nome": "Várzea Grande",
         "itens": 12,
@@ -127,8 +109,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-mt",
-        "nome": "Mato Grosso",
+        "id": "gn-mt-sinop",
+        "nome": "Sinop",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -136,8 +118,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-mt-sinop",
-        "nome": "Sinop",
+        "id": "gn-mt",
+        "nome": "Mato Grosso",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -163,6 +145,15 @@
       },
       {
         "tipo": "pauta",
+        "id": "gn-mt-rondonopol",
+        "nome": "Rondonópolis",
+        "itens": 11,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
         "id": "muvuca",
         "nome": "Muvuca Popular",
         "itens": 10,
@@ -180,15 +171,6 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "sonoticias",
-        "nome": "Só Notícias",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "assessoria",
         "id": "defesacivil-mt",
         "nome": "Defesa Civil de MT",
@@ -199,18 +181,18 @@
       },
       {
         "tipo": "assessoria",
-        "id": "pjc-mt",
-        "nome": "Polícia Judiciária Civil de MT",
+        "id": "pm-mt",
+        "nome": "Polícia Militar de MT",
         "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "assessoria",
-        "id": "pm-mt",
-        "nome": "Polícia Militar de MT",
-        "itens": 9,
+        "tipo": "pauta",
+        "id": "sonoticias",
+        "nome": "Só Notícias",
+        "itens": 8,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -252,6 +234,24 @@
         "erro": "HTTP 404"
       },
       {
+        "tipo": "pauta",
+        "id": "gn-mt-cuiaba",
+        "nome": "Cuiabá",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
+      },
+      {
+        "tipo": "pauta",
+        "id": "gn-mt-cap",
+        "nome": "Cuiabá",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
+      },
+      {
         "tipo": "resgate",
         "id": "hipernoticias",
         "nome": "Hipernotícias",
@@ -262,8 +262,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "sema-mt",
-        "nome": "Sema-MT",
+        "id": "gov-mt",
+        "nome": "Governo de MT",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -271,8 +271,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "gov-mt",
-        "nome": "Governo de MT",
+        "id": "sema-mt",
+        "nome": "Sema-MT",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -496,200 +496,187 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Ex-deputado Jajah Neves é encontrado morto em MT",
-      "veiculo": "g1 MT",
-      "editoria": "regional",
-      "quentura": 12,
-      "tambemEm": [
-        "O Documento",
-        "O Livre",
-        "VG Notícias"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre e mulher fica gravemente ferida em colisão com carreta na BR-070, em Várzea Grande",
-      "veiculo": "CenárioMT",
+      "titulo": "Cuiabá confirma dois novos casos de Mpox e Mato Grosso chega a cinco registros",
+      "veiculo": "Sapicuá",
       "editoria": "regional",
       "quentura": 7,
       "tambemEm": [
-        "Estadão MT",
+        "O Documento",
         "Muvuca Popular",
-        "VG Notícias"
+        "g1 MT"
       ]
     },
     {
-      "titulo": "Parlamento de Mato Grosso presta homenagem após morte de Jajah Neves",
+      "titulo": "Cuiabá confirma dois novos casos de Mpox e Mato Grosso chega a cinco diagnósticos em 2026",
       "veiculo": "CenárioMT",
       "editoria": "regional",
       "quentura": 7,
       "tambemEm": [
         "O Documento",
-        "O Livre",
-        "g1 MT"
-      ]
-    },
-    {
-      "titulo": "Ex-governador de MT é condenado a mais de 4 anos de prisão por fraude em licitação e corrupção",
-      "veiculo": "g1 MT",
-      "editoria": "regional",
-      "quentura": 7,
-      "tambemEm": [
-        "Estadão MT",
-        "O Documento",
-        "O Livre"
-      ]
-    },
-    {
-      "titulo": "Silval é condenado a 4 anos de prisão por esquema de superfaturamento de contrato",
-      "veiculo": "Estadão MT",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "O Documento",
-        "O Livre",
-        "g1 MT"
-      ]
-    },
-    {
-      "titulo": "Marcelo deixa Sinfra e assume presidência da Nova Rota e Maria Stella comandará secretaria",
-      "veiculo": "MT Econômico",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "O Documento",
-        "O Livre",
-        "g1 MT"
-      ]
-    },
-    {
-      "titulo": "Condenado a mais de 41 anos por duplo homicídio é preso no Pará",
-      "veiculo": "O Livre",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "Estadão MT",
-        "O Documento",
-        "g1 MT"
-      ]
-    },
-    {
-      "titulo": "PM que matou moradores em situação de rua é condenado a mais de 82 anos de prisão em MT",
-      "veiculo": "Primeira Página",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "Estadão MT",
-        "O Documento",
-        "O Livre"
-      ]
-    },
-    {
-      "titulo": "Motociclista morre atropelado por carreta e garupa fica gravemente ferida em Várzea Grande",
-      "veiculo": "Primeira Página",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "Estadão MT",
         "Muvuca Popular",
-        "CenárioMT"
+        "g1 MT"
       ]
     },
     {
-      "titulo": "Motociclista de 49 anos morre e mulher fica gravemente ferida em colisão com carreta na BR-070",
+      "titulo": "MT chega a cinco casos de mpox após dois novos diagnósticos",
       "veiculo": "Muvuca Popular",
       "editoria": "regional",
-      "quentura": 5,
+      "quentura": 7,
       "tambemEm": [
-        "Estadão MT",
-        "VG Notícias",
+        "O Documento",
+        "g1 MT",
         "CenárioMT"
       ]
     },
     {
-      "titulo": "Motociclista morre e mulher fica em estado grave após colisão com carreta em Mato Grosso",
-      "veiculo": "Só Notícias",
+      "titulo": "Mato Grosso confirma 2 novos casos de mpox em Cuiabá; três pacientes estão curados",
+      "veiculo": "g1 MT",
       "editoria": "regional",
-      "quentura": 5,
+      "quentura": 7,
       "tambemEm": [
-        "Estadão MT",
+        "O Documento",
         "Muvuca Popular",
-        "VG Notícias"
+        "CenárioMT"
       ]
     },
     {
-      "titulo": "Na Europa, Janaina Riva não se manifesta após acusações e morte de Jajah Neves em VG",
+      "titulo": "Mato Grosso confirma 2 novos casos de mpox em Cuiabá; três pacientes estão curados",
+      "veiculo": "G1",
+      "editoria": "regional",
+      "quentura": 7,
+      "tambemEm": [
+        "O Documento",
+        "Muvuca Popular",
+        "g1 MT"
+      ]
+    },
+    {
+      "titulo": "Mato Grosso registra dois novos casos confirmados de Mpox",
+      "veiculo": "Só Notícias",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "Muvuca Popular",
+        "g1 MT",
+        "CenárioMT"
+      ]
+    },
+    {
+      "titulo": "SES registra dois novos casos confirmados de Mpox",
+      "veiculo": "Isso É Notícia",
+      "quentura": 6,
+      "tambemEm": [
+        "Muvuca Popular",
+        "g1 MT",
+        "CenárioMT"
+      ]
+    },
+    {
+      "titulo": "Mais dois moradores de Cuiabá são diagnosticados com Mpox e casos em MT chegam a cinco",
       "veiculo": "O Documento",
       "editoria": "regional",
       "quentura": 5,
       "tambemEm": [
         "Muvuca Popular",
+        "g1 MT",
+        "CenárioMT"
+      ]
+    },
+    {
+      "titulo": "Preso último dos 4 envolvidos em assassinato no Nortão",
+      "veiculo": "Só Notícias",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "O Documento",
         "O Livre",
         "g1 MT"
       ]
     },
     {
-      "titulo": "Ex-deputado Jajah Neves é encontrado morto em Várzea Grande",
-      "veiculo": "Diario de Cuiabá",
+      "titulo": "Mega-Sena 3094: aposta única de MT acerta cinco números e ganha R$ 20 mil; prêmio principal acumula",
+      "veiculo": "g1 MT",
       "editoria": "regional",
-      "quentura": 5,
+      "quentura": 2,
       "tambemEm": [
-        "O Documento",
-        "g1 MT",
-        "VG Notícias"
-      ]
-    },
-    {
-      "titulo": "Janaina Riva repudia associação de seu nome à morte de Jajah Neves e anuncia medidas judiciais",
-      "veiculo": "VG Notícias",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "O Documento",
-        "Muvuca Popular",
-        "g1 MT"
-      ]
-    },
-    {
-      "titulo": "Sem prova ou taxa: prefeitura seletivo para professores e auxiliares com salários de até R$ 3,8 mil",
-      "veiculo": "Primeira Página",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Só Notícias",
-        "Eu Ideal"
-      ]
-    },
-    {
-      "titulo": "VÍDEOS: Motociclista morre atropelado por carreta na Rodovia dos Imigrantes em VG",
-      "veiculo": "Estadão MT",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Muvuca Popular",
-        "CenárioMT",
         "Primeira Página"
       ]
     },
     {
-      "titulo": "De R$ 3,2 para R$ 2,8 bi: Paço encaminha à Câmara substitutivo que reduz orçamento de 2027",
-      "veiculo": "A Tribuna MT",
+      "titulo": "Nova secretária da Sinfra admite que BRT em Cuiabá e Várzea Grande segue sem prazo definido",
+      "veiculo": "Infoverus",
       "editoria": "regional",
-      "quentura": 4,
+      "quentura": 2,
       "tambemEm": [
-        "Portal MT",
-        "Primeira Hora",
-        "FOLHAMAX"
+        "O Documento",
+        "Prefeitura Municipal de Várzea Grande - Página Inicial"
       ]
     },
     {
-      "titulo": "Governo de MT nomeia novo presidente da Nova Rota do Oeste",
-      "veiculo": "g1 MT",
+      "titulo": "Servidor, Michael Alves, é efetivado como secretário de Saúde de Várzea Grande",
+      "veiculo": "Prefeitura Municipal de Várzea Grande - Página Inicial",
       "editoria": "regional",
-      "quentura": 4,
+      "quentura": 2,
       "tambemEm": [
         "O Documento",
-        "O Livre",
-        "MT Econômico"
+        "Infoverus"
+      ]
+    },
+    {
+      "titulo": "Justiça adia júri de PM envolvido em assassinato de advogado em Cuiabá",
+      "veiculo": "Isso É Notícia",
+      "quentura": 2,
+      "tambemEm": [
+        "g1 MT",
+        "Só Notícias"
+      ]
+    },
+    {
+      "titulo": "Penedo entrega mais 100 próteses dentárias por meio do Programa Sorriso para Todos",
+      "veiculo": "Portal NN1",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Correio do Povo Penedo",
+        "Web Rádio Terra"
+      ]
+    },
+    {
+      "titulo": "Caso Renato Nery: Justiça adia júri de PM envolvido em assassinato de advogado em Cuiabá",
+      "veiculo": "g1 MT",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Só Notícias",
+        "Isso É Notícia"
+      ]
+    },
+    {
+      "titulo": "Programa Sorriso para Todos entrega 100 próteses dentárias em Penedo",
+      "veiculo": "Correio do Povo Penedo",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Portal NN1",
+        "Web Rádio Terra"
+      ]
+    },
+    {
+      "titulo": "CRAS de Sinop abrem neste sábado (5) para último mutirão do Cadastro Único de 2026",
+      "veiculo": "REDE BRASIL DE TELEVISÃO",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Só Notícias"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Rondonópolis tem contas de 2025 aprovadas pelo TCE-MT",
+      "veiculo": "Estadão MT",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "CenárioMT"
       ]
     }
   ]

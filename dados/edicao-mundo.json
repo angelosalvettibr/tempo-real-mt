@@ -1,24 +1,33 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-03T13:18:21.931Z",
+  "gerado": "2026-12-04T08:36:17.991Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 43,
-    "fonteLivre": 60,
-    "confirmadas": 2,
+    "pauta": 44,
+    "fonteLivre": 65,
+    "confirmadas": 3,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 5
+    "semFonte": 6
   },
   "fontes": {
-    "checadas": 29,
+    "checadas": 30,
     "responderam": 24,
     "entregando": 14,
-    "itens": 103,
+    "itens": 109,
     "lista": [
       {
         "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "resgate",
         "id": "euronews",
         "nome": "Euronews",
         "itens": 12,
@@ -28,8 +37,8 @@
       },
       {
         "tipo": "livre",
-        "id": "vaticano",
-        "nome": "Vatican News",
+        "id": "onu",
+        "nome": "ONU News",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -45,19 +54,10 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
-        "itens": 11,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "livre",
         "id": "ec-noticias",
         "nome": "Comissão Europeia",
-        "itens": 11,
+        "itens": 12,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,7 +66,16 @@
         "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 9,
+        "itens": 11,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "vaticano",
+        "nome": "Vatican News",
+        "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -84,24 +93,6 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 6,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 5,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
         "itens": 5,
         "ok": true,
         "respondeu": true,
@@ -117,10 +108,19 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 4,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "livre",
         "id": "ab-inter",
         "nome": "Agência Brasil",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -129,7 +129,7 @@
         "tipo": "livre",
         "id": "usgs",
         "nome": "USGS",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -153,18 +153,18 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 406"
       },
       {
         "tipo": "livre",
-        "id": "scidev",
-        "nome": "SciDev.Net",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -178,6 +178,15 @@
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 429"
+      },
+      {
+        "tipo": "livre",
+        "id": "scidev",
+        "nome": "SciDev.Net",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -235,15 +244,6 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "voa-pt",
         "nome": "Voz da América",
         "itens": 0,
@@ -271,6 +271,15 @@
       },
       {
         "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "globalvoices-pt",
         "nome": "Global Voices",
         "itens": 0,
@@ -285,47 +294,52 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "BBC Brasil",
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "A surpreendente e polêmica destituição do presidente do comitê que concede o Prêmio Nobel da Paz",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "Folha Mundo",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Partido governista da Noruega destitui presidente do Comitê do Nobel da Paz",
+      "titulo": "Milei divulga vídeo feito com inteligência artificial em que agride jornalistas; veja",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
-      "quentura": 2,
+      "quentura": 1,
       "tambemEm": [
-        "BBC Brasil",
         "g1 Mundo"
       ]
     },
     {
-      "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+      "titulo": "Racha no Mercosul: Brasil e Paraguai defendem negociar em bloco; Argentina e Uruguai, flexibilidade para acordos individuais",
       "veiculo": "g1 Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "BBC Brasil"
+        "RFI Brasil"
       ]
     },
     {
-      "titulo": "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
-      "veiculo": "BBC Brasil",
+      "titulo": "Milei compartilha vídeo feito com IA em que aparece como super-herói agredindo jornalistas",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Chips da Nvidia são contrabandeados para fora dos EUA, admite CEO durante audiência no Senado",
+      "veiculo": "© 美联社图片",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Vídeo. Estados Unidos: CEO da Nvidia admite contrabando de chips em audição no Senado",
+      "veiculo": "Euronews.com",
+      "quentura": 1,
+      "tambemEm": [
+        "© 美联社图片"
+      ]
+    },
+    {
+      "titulo": "Brasil quer enquadrar parceiros do Mercosul e questionar negociações individuais de Argentina e Uruguai",
+      "veiculo": "RFI Brasil",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
