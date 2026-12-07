@@ -1,26 +1,35 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-06T17:01:30.194Z",
+  "gerado": "2026-12-07T00:07:26.675Z",
   "modelo": "(nenhum)",
   "numeros": {
     "pauta": 38,
-    "fonteLivre": 28,
+    "fonteLivre": 20,
     "confirmadas": 0,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 10
+    "semFonte": 7
   },
   "fontes": {
-    "checadas": 30,
-    "responderam": 25,
-    "entregando": 12,
-    "itens": 66,
+    "checadas": 28,
+    "responderam": 23,
+    "entregando": 9,
+    "itens": 58,
     "lista": [
       {
         "tipo": "pauta",
         "id": "euronews",
         "nome": "Euronews",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -37,27 +46,9 @@
       },
       {
         "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 8,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 5,
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -72,10 +63,19 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
-        "itens": 4,
+        "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -84,25 +84,7 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -111,15 +93,6 @@
         "tipo": "livre",
         "id": "onu",
         "nome": "ONU News",
-        "itens": 1,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
         "itens": 1,
         "ok": true,
         "respondeu": true,
@@ -136,8 +109,35 @@
       },
       {
         "tipo": "livre",
+        "id": "conversation",
+        "nome": "The Conversation",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "globalvoices-pt",
         "nome": "Global Voices",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -226,15 +226,6 @@
       },
       {
         "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
         "itens": 0,
@@ -253,8 +244,8 @@
       },
       {
         "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -271,17 +262,8 @@
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,57 +276,42 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "EUA: Nidal Hasan executado por fuzilamento na base de Fort Hood",
-      "veiculo": "Euronews",
-      "editoria": "internacional",
-      "quentura": 4,
-      "tambemEm": [
-        "AP Photo/Jon Cherry - Jon Cherry",
-        "Folha Mundo",
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "EUA: autor de massacre em base militar é fuzilado pelo Exército; primeira execução do tipo desde 1961",
-      "veiculo": "AP Photo/Jon Cherry - Jon Cherry",
-      "editoria": "internacional",
-      "quentura": 4,
-      "tambemEm": [
-        "Euronews",
-        "Folha Mundo",
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso'",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 4,
-      "tambemEm": [
-        "Euronews",
-        "AP Photo/Jon Cherry - Jon Cherry",
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 3,
-      "tambemEm": [
-        "Euronews",
-        "AP Photo/Jon Cherry - Jon Cherry",
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "Forças Armadas dos EUA executam ex-major por fuzilamento, o primeiro desde 1945",
+      "titulo": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
       "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 2,
       "tambemEm": [
         "Euronews",
-        "AP Photo/Jon Cherry - Jon Cherry"
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Israel: líder da oposição Gadi Eisenkot diz ter apoio para governo minoritário",
+      "veiculo": "Euronews",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "BBC Brasil",
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Gadi Eisenkot anuncia novo governo em Israel e sinaliza fim da era Netanyahu",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "Euronews",
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Le Pen se aproxima de Meloni e propõe reforma conservadora na União Europeia",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "© AP/Manon Cruz/Aurelien Morissard"
       ]
     },
     {
@@ -366,30 +333,12 @@
       ]
     },
     {
-      "titulo": "Israel diz ter morto líder da ala militar do Hamas em Gaza",
-      "veiculo": "Euronews",
+      "titulo": "Le Pen e Meloni tentam superar divergências de olho em eleições que podem redesenhar a Europa",
+      "veiculo": "© AP/Manon Cruz/Aurelien Morissard",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
         "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Israel diz ter matado chefe militar do Hamas em ataque na Faixa de Gaza",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
-      ]
-    },
-    {
-      "titulo": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "BBC Brasil"
       ]
     }
   ]
