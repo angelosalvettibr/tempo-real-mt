@@ -1,12 +1,12 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-09T23:25:07.711Z",
+  "gerado": "2026-12-11T01:36:03.193Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 43,
-    "fonteLivre": 68,
-    "confirmadas": 0,
+    "pauta": 41,
+    "fonteLivre": 62,
+    "confirmadas": 2,
     "publicadas": 0,
     "resgatadas": 0,
     "semFonte": 8
@@ -15,7 +15,7 @@
     "checadas": 30,
     "responderam": 24,
     "entregando": 13,
-    "itens": 111,
+    "itens": 103,
     "lista": [
       {
         "tipo": "pauta",
@@ -37,8 +37,8 @@
       },
       {
         "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
+        "id": "onu",
+        "nome": "ONU News",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -55,8 +55,17 @@
       },
       {
         "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -73,17 +82,8 @@
       },
       {
         "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
+        "id": "conversation",
+        "nome": "The Conversation",
         "itens": 8,
         "ok": true,
         "respondeu": true,
@@ -93,25 +93,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 7,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 7,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
-        "itens": 4,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -120,7 +102,7 @@
         "tipo": "livre",
         "id": "globalvoices-en",
         "nome": "Global Voices (EN)",
-        "itens": 4,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -130,6 +112,24 @@
         "id": "globalvoices-pt",
         "nome": "Global Voices",
         "itens": 2,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
+        "itens": 1,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
+        "itens": 1,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -151,15 +151,6 @@
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 406"
-      },
-      {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
       },
       {
         "tipo": "livre",
@@ -199,8 +190,8 @@
       },
       {
         "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -208,8 +199,8 @@
       },
       {
         "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
+        "id": "oms-news",
+        "nome": "OMS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -253,8 +244,8 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "unicef-br",
+        "nome": "Unicef",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -262,8 +253,8 @@
       },
       {
         "tipo": "livre",
-        "id": "unicef-br",
-        "nome": "Unicef",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -286,6 +277,15 @@
         "ok": false,
         "respondeu": true,
         "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       }
     ]
   },
@@ -294,17 +294,72 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Para lidar com a AfD, partidos alemães precisam fazer mais do que buscar culpados",
+      "titulo": "Quem é Gadi Eisenkot, novo primeiro-ministro de Israel que derrubou Netanyahu",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
-      "quentura": 1,
+      "quentura": 4,
       "tambemEm": [
-        "Euronews.com"
+        "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+        "BBC Brasil",
+        "g1 Mundo"
       ]
     },
     {
-      "titulo": "Acordo com ultraortodoxos deixa Eisenkot a um passo de encerrar longa era Netanyahu em Israel",
-      "veiculo": "© AP Photo/Ohad Zwigenberg",
+      "titulo": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 4,
+      "tambemEm": [
+        "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+        "BBC Brasil",
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 4,
+      "tambemEm": [
+        "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+        "Folha Mundo",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Gadi Eisenkot acaba com era Netanyahu e é o novo primeiro-ministro de Israel",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 4,
+      "tambemEm": [
+        "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+        "BBC Brasil",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Israel: Gadi Eisenkot deve assumir o governo e encerrar era Netanyahu após quase duas décadas",
+      "veiculo": "AP Photo/Ohad Zwigenberg - Ohad Zwigenberg",
+      "editoria": "internacional",
+      "quentura": 4,
+      "tambemEm": [
+        "BBC Brasil",
+        "Folha Mundo",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Como Israel pode mudar com novo primeiro-ministro",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Em coletiva anual, Putin não define prazo para fim da guerra na Ucrânia e convida Zelensky para negociar em Moscou",
+      "veiculo": "AP Photo/Pavel Bednyakov - Pavel Bednyakov",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -312,55 +367,12 @@
       ]
     },
     {
-      "titulo": "Apoiadores do Hezbollah bloqueiam acesso ao aeroporto de Beirute, e Exército é acionado",
+      "titulo": "Putin só admite negociar após cumprir sua meta na Ucrânia",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "AP Photo/Hassan Ammar - Hassan Ammar"
-      ]
-    },
-    {
-      "titulo": "Partido ultraortodoxo fecha acordo com Eisenkot; novo governo de Israel será votado na quinta (10)",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "© AP Photo/Ohad Zwigenberg"
-      ]
-    },
-    {
-      "titulo": "Exército libanês libera ruas de Beirute após bloqueio sem precedentes de apoiadores do Hezbollah",
-      "veiculo": "AP Photo/Hassan Ammar - Hassan Ammar",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Alemanha: AfD aponta a participação no governo federal após vitória de Siegmund na Saxónia-Anhalt",
-      "veiculo": "Euronews.com",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
-      "veiculo": "AP Photo/Amr Nabil - Amr Nabil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews.com"
-      ]
-    },
-    {
-      "titulo": "Arábia Saudita: ataque dos houthis à Kingdom Tower, em Riade, faz 13 feridos",
-      "veiculo": "Euronews.com",
-      "quentura": 1,
-      "tambemEm": [
-        "AP Photo/Amr Nabil - Amr Nabil"
+        "AP Photo/Pavel Bednyakov - Pavel Bednyakov"
       ]
     }
   ]
