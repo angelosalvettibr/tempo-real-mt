@@ -1,40 +1,22 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-17T02:14:26.667Z",
+  "gerado": "2026-12-17T15:03:53.865Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 43,
-    "fonteLivre": 65,
-    "confirmadas": 2,
+    "pauta": 41,
+    "fonteLivre": 57,
+    "confirmadas": 0,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 3
+    "semFonte": 6
   },
   "fontes": {
     "checadas": 31,
-    "responderam": 25,
+    "responderam": 24,
     "entregando": 13,
-    "itens": 108,
+    "itens": 98,
     "lista": [
-      {
-        "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
       {
         "tipo": "resgate",
         "id": "euronews",
@@ -49,6 +31,15 @@
         "id": "vaticano",
         "nome": "Vatican News",
         "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -72,9 +63,9 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -84,7 +75,16 @@
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
-        "itens": 10,
+        "itens": 9,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "onu",
+        "nome": "ONU News",
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -93,15 +93,15 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 5,
+        "itens": 4,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
+        "tipo": "pauta",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
         "itens": 4,
         "ok": true,
         "respondeu": true,
@@ -118,17 +118,17 @@
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
         "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -172,21 +172,21 @@
       },
       {
         "tipo": "livre",
-        "id": "scidev",
-        "nome": "SciDev.Net",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "eeas-pt",
         "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "scidev",
+        "nome": "SciDev.Net",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 415"
       },
       {
         "tipo": "livre",
@@ -208,8 +208,8 @@
       },
       {
         "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -217,8 +217,8 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -244,6 +244,15 @@
       },
       {
         "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "oms-news",
         "nome": "OMS",
         "itens": 0,
@@ -262,8 +271,8 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -273,15 +282,6 @@
         "tipo": "livre",
         "id": "globalvoices-pt",
         "nome": "Global Voices",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -303,27 +303,62 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "O Natal e as tradições cristãs da Europa estão a ser alvo de ataque? A verdade por trás das publicações virais",
-      "veiculo": "Euronews.com",
+      "titulo": "EUA: deputados votam para tentar derrubar veto de Trump sobre caso Epstein",
+      "veiculo": "AP Photo/Sydney Schaefer - Sydney Schaefer",
+      "editoria": "internacional",
+      "quentura": 3,
+      "tambemEm": [
+        "Folha Mundo",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Trump barra lei que ampliaria acesso a arquivos Epstein, e Câmara tenta derrubar decisão",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 3,
+      "tambemEm": [
+        "AP Photo/Sydney Schaefer - Sydney Schaefer",
+        "BBC Brasil",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Caso Epstein: Trump chama de 'corajoso' veto a divulgação de novos arquivos e diz que vítimas se recusaram a depor",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
       "quentura": 2,
       "tambemEm": [
-        "Euronews"
+        "AP Photo/Sydney Schaefer - Sydney Schaefer",
+        "Folha Mundo"
       ]
     },
     {
-      "titulo": "Europa: desinformação sobre ataques ao Natal alimenta medos nas redes sociais",
-      "veiculo": "Euronews",
-      "quentura": 1,
+      "titulo": "Deputados dos EUA tentam derrubar veto de Trump a projeto sobre caso Epstein",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 2,
       "tambemEm": [
-        "Euronews.com"
+        "AP Photo/Sydney Schaefer - Sydney Schaefer",
+        "Folha Mundo"
       ]
     },
     {
-      "titulo": "Vídeo. O Natal e as tradições cristãs da Europa estão a ser alvo de ataques?",
-      "veiculo": "Euronews",
+      "titulo": "Mais de 2 milhões de arquivos sobre Epstein ainda não foram divulgados, aponta análise",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "Euronews.com"
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
       ]
     }
   ]
