@@ -1,21 +1,21 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-18T14:56:39.474Z",
+  "gerado": "2026-12-18T21:55:06.054Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 41,
-    "fonteLivre": 61,
-    "confirmadas": 3,
+    "pauta": 39,
+    "fonteLivre": 58,
+    "confirmadas": 0,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 7
+    "semFonte": 6
   },
   "fontes": {
     "checadas": 30,
     "responderam": 24,
     "entregando": 13,
-    "itens": 102,
+    "itens": 97,
     "lista": [
       {
         "tipo": "pauta",
@@ -36,9 +36,9 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -48,24 +48,15 @@
         "tipo": "livre",
         "id": "conversation",
         "nome": "The Conversation",
-        "itens": 11,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
         "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
+        "tipo": "resgate",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 9,
         "ok": true,
         "respondeu": true,
@@ -84,7 +75,16 @@
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
-        "itens": 8,
+        "itens": 9,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -93,16 +93,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 6,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 6,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -117,10 +108,19 @@
         "erro": null
       },
       {
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
+        "itens": 4,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -253,6 +253,15 @@
       },
       {
         "tipo": "livre",
+        "id": "oms-news",
+        "nome": "OMS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
         "itens": 0,
@@ -264,15 +273,6 @@
         "tipo": "livre",
         "id": "eeas-pt",
         "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,51 +294,37 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "BBC Brasil",
-        "AP Photo/Jacquelyn Martin - Jacquelyn Martin"
-      ]
-    },
-    {
-      "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "AP Photo/Jacquelyn Martin - Jacquelyn Martin",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Congresso dos EUA derruba veto de Trump à lei que exige mais transparência no caso Epstein",
-      "veiculo": "AP Photo/Jacquelyn Martin - Jacquelyn Martin",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "BBC Brasil",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Ucrânia ataca ponte da Crimeia antes de trégua com a Rússia",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews.com"
-      ]
-    },
-    {
       "titulo": "Estados da Alemanha decidem estudar proibição da AfD",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
         "RFI Brasil"
+      ]
+    },
+    {
+      "titulo": "Residentes de São Paulo tentam recuperar bens após cheias devastadoras",
+      "veiculo": "Euronews",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Vídeo. Residentes de São Paulo tentam recuperar bens após cheias devastadoras",
+      "veiculo": "Euronews.com",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews"
+      ]
+    },
+    {
+      "titulo": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "BBC Brasil"
       ]
     },
     {
@@ -351,11 +337,12 @@
       ]
     },
     {
-      "titulo": "Ucrânia lança ataque na região ocupada de Luhansk: três mortos e explosões junto à ponte da Crimeia",
-      "veiculo": "Euronews.com",
+      "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "Folha Mundo"
+        "g1 Mundo"
       ]
     }
   ]
