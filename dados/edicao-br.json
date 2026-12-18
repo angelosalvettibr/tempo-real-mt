@@ -1,22 +1,31 @@
 {
   "uf": "br",
   "estado": "Brasil",
-  "gerado": "2026-12-17T22:03:40.485Z",
+  "gerado": "2026-12-18T01:29:28.389Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 212,
+    "pauta": 215,
     "fonteLivre": 88,
-    "confirmadas": 28,
+    "confirmadas": 25,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 30
+    "semFonte": 32
   },
   "fontes": {
     "checadas": 130,
     "responderam": 77,
     "entregando": 30,
-    "itens": 300,
+    "itens": 303,
     "lista": [
+      {
+        "tipo": "pauta",
+        "id": "exame",
+        "nome": "Exame",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "cartacapital",
@@ -28,8 +37,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "exame",
-        "nome": "Exame",
+        "id": "congresso",
+        "nome": "Congresso em Foco",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -55,15 +64,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "folha",
-        "nome": "Folha",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "metropoles",
         "nome": "Metrópoles",
         "itens": 12,
@@ -82,8 +82,8 @@
       },
       {
         "tipo": "resgate",
-        "id": "valor",
-        "nome": "Valor",
+        "id": "r7",
+        "nome": "R7",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -91,8 +91,8 @@
       },
       {
         "tipo": "resgate",
-        "id": "r7",
-        "nome": "R7",
+        "id": "valor",
+        "nome": "Valor",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -145,8 +145,17 @@
       },
       {
         "tipo": "pauta",
-        "id": "congresso",
-        "nome": "Congresso em Foco",
+        "id": "g1",
+        "nome": "g1",
+        "itens": 11,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "folha",
+        "nome": "Folha",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -163,8 +172,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "g1",
-        "nome": "g1",
+        "id": "bbcbr",
+        "nome": "BBC Brasil",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -190,7 +199,7 @@
       },
       {
         "tipo": "livre",
-        "id": "ab-economia",
+        "id": "ab-justica",
         "nome": "Agência Brasil",
         "itens": 10,
         "ok": true,
@@ -208,18 +217,9 @@
       },
       {
         "tipo": "livre",
-        "id": "ab-justica",
+        "id": "ab-economia",
         "nome": "Agência Brasil",
         "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "bbcbr",
-        "nome": "BBC Brasil",
-        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -237,7 +237,7 @@
         "tipo": "pauta",
         "id": "infomoney",
         "nome": "InfoMoney",
-        "itens": 8,
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -330,7 +330,7 @@
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "This operation was aborted"
       },
       {
         "tipo": "pauta",
@@ -388,8 +388,8 @@
       },
       {
         "tipo": "livre",
-        "id": "conab",
-        "nome": "Conab",
+        "id": "embrapa",
+        "nome": "Embrapa",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -406,15 +406,6 @@
       },
       {
         "tipo": "livre",
-        "id": "stj",
-        "nome": "STJ",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "gov-br",
         "nome": "gov.br",
         "itens": 0,
@@ -424,8 +415,8 @@
       },
       {
         "tipo": "livre",
-        "id": "stf",
-        "nome": "STF",
+        "id": "stj",
+        "nome": "STJ",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -433,12 +424,21 @@
       },
       {
         "tipo": "livre",
-        "id": "embrapa",
-        "nome": "Embrapa",
+        "id": "conab",
+        "nome": "Conab",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "stf",
+        "nome": "STF",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "fetch failed"
+        "erro": "HTTP 404"
       },
       {
         "tipo": "livre",
@@ -469,8 +469,8 @@
       },
       {
         "tipo": "livre",
-        "id": "anp",
-        "nome": "ANP",
+        "id": "inmet",
+        "nome": "Inmet",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -478,12 +478,12 @@
       },
       {
         "tipo": "livre",
-        "id": "inmet",
-        "nome": "Inmet",
+        "id": "anp",
+        "nome": "ANP",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 500"
+        "erro": "HTTP 404"
       },
       {
         "tipo": "livre",
@@ -505,15 +505,6 @@
       },
       {
         "tipo": "livre",
-        "id": "unicamp",
-        "nome": "Unicamp",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "globalvoices-pt",
         "nome": "Global Voices",
         "itens": 0,
@@ -523,26 +514,8 @@
       },
       {
         "tipo": "livre",
-        "id": "wikinews-es",
-        "nome": "Wikinoticias",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 429"
-      },
-      {
-        "tipo": "livre",
-        "id": "prf",
-        "nome": "Polícia Rodoviária Federal",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
-        "id": "saude",
-        "nome": "Ministério da Saúde",
+        "id": "unicamp",
+        "nome": "Unicamp",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -559,8 +532,35 @@
       },
       {
         "tipo": "livre",
+        "id": "wikinews-es",
+        "nome": "Wikinoticias",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
+      },
+      {
+        "tipo": "livre",
         "id": "pf",
         "nome": "Polícia Federal",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "prf",
+        "nome": "Polícia Rodoviária Federal",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "saude",
+        "nome": "Ministério da Saúde",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -586,15 +586,6 @@
       },
       {
         "tipo": "livre",
-        "id": "mj",
-        "nome": "Ministério da Justiça",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "cgu",
         "nome": "CGU",
         "itens": 0,
@@ -606,6 +597,15 @@
         "tipo": "livre",
         "id": "icmbio",
         "nome": "ICMBio",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "mj",
+        "nome": "Ministério da Justiça",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -631,6 +631,15 @@
       },
       {
         "tipo": "livre",
+        "id": "trabalho",
+        "nome": "Ministério do Trabalho",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
         "id": "transportes",
         "nome": "Ministério dos Transportes",
         "itens": 0,
@@ -642,15 +651,6 @@
         "tipo": "livre",
         "id": "mds",
         "nome": "Ministério do Desenvolvimento Social",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
-        "id": "trabalho",
-        "nome": "Ministério do Trabalho",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -694,15 +694,6 @@
       },
       {
         "tipo": "livre",
-        "id": "dnit",
-        "nome": "Dnit",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "anvisa",
         "nome": "Anvisa",
         "itens": 0,
@@ -712,8 +703,8 @@
       },
       {
         "tipo": "livre",
-        "id": "inss",
-        "nome": "INSS",
+        "id": "dnit",
+        "nome": "Dnit",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -730,12 +721,12 @@
       },
       {
         "tipo": "livre",
-        "id": "tcu",
-        "nome": "TCU",
+        "id": "inss",
+        "nome": "INSS",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 404"
       },
       {
         "tipo": "livre",
@@ -748,12 +739,12 @@
       },
       {
         "tipo": "livre",
-        "id": "ipea",
-        "nome": "Ipea",
+        "id": "tcu",
+        "nome": "TCU",
         "itens": 0,
         "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -766,8 +757,8 @@
       },
       {
         "tipo": "livre",
-        "id": "antt",
-        "nome": "ANTT",
+        "id": "ipea",
+        "nome": "Ipea",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -784,8 +775,17 @@
       },
       {
         "tipo": "livre",
-        "id": "cnj",
-        "nome": "CNJ",
+        "id": "antt",
+        "nome": "ANTT",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "planalto",
+        "nome": "Planalto",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -793,8 +793,8 @@
       },
       {
         "tipo": "livre",
-        "id": "planalto",
-        "nome": "Planalto",
+        "id": "cnj",
+        "nome": "CNJ",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -811,8 +811,8 @@
       },
       {
         "tipo": "livre",
-        "id": "govbr",
-        "nome": "gov.br",
+        "id": "cvm",
+        "nome": "CVM",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -820,8 +820,8 @@
       },
       {
         "tipo": "livre",
-        "id": "cvm",
-        "nome": "CVM",
+        "id": "govbr",
+        "nome": "gov.br",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -856,6 +856,15 @@
       },
       {
         "tipo": "livre",
+        "id": "justica",
+        "nome": "Ministério da Justiça",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
         "id": "saude-fed",
         "nome": "Ministério da Saúde",
         "itens": 0,
@@ -874,26 +883,8 @@
       },
       {
         "tipo": "livre",
-        "id": "justica",
-        "nome": "Ministério da Justiça",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "dpu",
         "nome": "Defensoria Pública da União",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "anatel",
-        "nome": "Anatel",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -910,8 +901,8 @@
       },
       {
         "tipo": "livre",
-        "id": "anm",
-        "nome": "ANM",
+        "id": "ana",
+        "nome": "ANA",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -919,8 +910,8 @@
       },
       {
         "tipo": "livre",
-        "id": "ana",
-        "nome": "ANA",
+        "id": "anm",
+        "nome": "ANM",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -934,6 +925,15 @@
         "ok": false,
         "respondeu": true,
         "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "anatel",
+        "nome": "Anatel",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 429"
       },
       {
         "tipo": "livre",
@@ -964,8 +964,8 @@
       },
       {
         "tipo": "livre",
-        "id": "bndes",
-        "nome": "BNDES",
+        "id": "portos",
+        "nome": "Ministério de Portos e Aeroportos",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -973,8 +973,8 @@
       },
       {
         "tipo": "livre",
-        "id": "portos",
-        "nome": "Ministério de Portos e Aeroportos",
+        "id": "bndes",
+        "nome": "BNDES",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -1036,15 +1036,6 @@
       },
       {
         "tipo": "livre",
-        "id": "stj-inf",
-        "nome": "STJ",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 403"
-      },
-      {
-        "tipo": "livre",
         "id": "epe",
         "nome": "EPE",
         "itens": 0,
@@ -1054,35 +1045,17 @@
       },
       {
         "tipo": "livre",
-        "id": "integra",
-        "nome": "Ministério da Integração",
+        "id": "stj-inf",
+        "nome": "STJ",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "codevasf",
-        "nome": "Codevasf",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 403"
       },
       {
         "tipo": "livre",
         "id": "sudam",
         "nome": "Sudam",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "camara-inf",
-        "nome": "Câmara dos Deputados",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -1099,8 +1072,44 @@
       },
       {
         "tipo": "livre",
+        "id": "integra",
+        "nome": "Ministério da Integração",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "camara-inf",
+        "nome": "Câmara dos Deputados",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "codevasf",
+        "nome": "Codevasf",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "ibama-inf",
         "nome": "Ibama — licenciamento",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ipeadata",
+        "nome": "Ipea — Carta de Conjuntura",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -1123,15 +1132,6 @@
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
-        "id": "ipeadata",
-        "nome": "Ipea — Carta de Conjuntura",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
       },
       {
         "tipo": "livre",
@@ -1194,187 +1194,183 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Ministro do TSE suspende diplomação de Deltan após conflito entre decisões",
-      "veiculo": "InfoMoney",
+      "titulo": "Dia de Sorte hoje: resultado do concurso 1375 e números sorteados",
+      "veiculo": "g1",
       "editoria": "brasil",
-      "quentura": 13,
+      "quentura": 5,
       "tambemEm": [
-        "CartaCapital",
-        "BBC Brasil",
-        "Congresso em Foco"
+        "Metrópoles",
+        "InfoMoney"
       ]
     },
     {
-      "titulo": "TSE: Nunes Marques deixa advogado sem resposta sobre diplomação de Deltan",
-      "veiculo": "Migalhas",
-      "quentura": 11,
+      "titulo": "Lotofácil hoje: resultado do concurso 3857 e números sorteados",
+      "veiculo": "g1",
+      "editoria": "brasil",
+      "quentura": 5,
       "tambemEm": [
-        "CartaCapital",
-        "BBC Brasil",
-        "Congresso em Foco"
+        "Metrópoles",
+        "InfoMoney"
+      ]
+    },
+    {
+      "titulo": "Confira o resultado da Lotofácil 3857, sorteada hoje (17/12)",
+      "veiculo": "Metrópoles",
+      "editoria": "brasil",
+      "quentura": 5,
+      "tambemEm": [
+        "g1",
+        "InfoMoney"
+      ]
+    },
+    {
+      "titulo": "Quina hoje, concurso 7189: confira o resultado sorteado nesta quinta-feira (X)",
+      "veiculo": "InfoMoney",
+      "editoria": "brasil",
+      "quentura": 4,
+      "tambemEm": [
+        "g1",
+        "Metrópoles"
+      ]
+    },
+    {
+      "titulo": "STF forma maioria para rejeitar adiamento da reforma tributária",
+      "veiculo": "CartaCapital",
+      "editoria": "brasil",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 Política",
+        "InfoMoney",
+        "JOTA"
       ]
     },
     {
       "titulo": "Lula confirma permanência de Alexandre Padilha no Ministério da Saúde",
       "veiculo": "Correio Braziliense",
-      "quentura": 7,
-      "tambemEm": [
-        "BBC Brasil",
-        "g1 Política",
-        "JOTA"
-      ]
-    },
-    {
-      "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-      "veiculo": "g1 Política",
-      "editoria": "brasil",
-      "quentura": 7,
-      "tambemEm": [
-        "BBC Brasil",
-        "JOTA",
-        "Valor Econômico"
-      ]
-    },
-    {
-      "titulo": "Dino suspende diplomação de suplente do Novo ao Senado pelo Maranhão",
-      "veiculo": "Congresso em Foco",
-      "editoria": "brasil",
-      "quentura": 5,
-      "tambemEm": [
-        "BBC Brasil",
-        "CNN Brasil",
-        "Poder360"
-      ]
-    },
-    {
-      "titulo": "Padilha vai continuar ministro da Saúde, diz Lula",
-      "veiculo": "R7",
-      "quentura": 5,
-      "tambemEm": [
-        "g1 Política",
-        "JOTA",
-        "Valor Econômico"
-      ]
-    },
-    {
-      "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-      "veiculo": "BBC Brasil",
-      "editoria": "brasil",
       "quentura": 4,
-      "tambemEm": [
-        "g1 Política",
-        "JOTA",
-        "R7"
-      ]
-    },
-    {
-      "titulo": "Nome de confiança de Lula e com trajetória no PT-SP, Padilha seguirá no comando da Saúde",
-      "veiculo": "JOTA",
-      "editoria": "brasil",
-      "quentura": 4,
-      "tambemEm": [
-        "g1 Política",
-        "Valor Econômico",
-        "R7"
-      ]
-    },
-    {
-      "titulo": "Congresso dos EUA derruba veto de Trump sobre arquivos Epstein",
-      "veiculo": "Poder360",
-      "editoria": "brasil",
-      "quentura": 3,
-      "tambemEm": [
-        "CartaCapital",
-        "BBC Brasil",
-        "CNN Brasil"
-      ]
-    },
-    {
-      "titulo": "Trump diz não ter nada a esconder após derrubada de veto sobre Epstein",
-      "veiculo": "CNN Brasil",
-      "editoria": "brasil",
-      "quentura": 3,
-      "tambemEm": [
-        "CartaCapital",
-        "BBC Brasil",
-        "Poder360"
-      ]
-    },
-    {
-      "titulo": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
-      "veiculo": "g1 Política",
-      "editoria": "brasil",
-      "quentura": 3,
-      "tambemEm": [
-        "Valor Econômico",
-        "R7",
-        "Correio Braziliense"
-      ]
-    },
-    {
-      "titulo": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
-      "veiculo": "BBC Brasil",
-      "editoria": "brasil",
-      "quentura": 2,
-      "tambemEm": [
-        "CNN Brasil",
-        "Poder360"
-      ]
-    },
-    {
-      "titulo": "Câmara de SP aprova em 1º turno volta de bebida alcóolica em estádios",
-      "veiculo": "Congresso em Foco",
-      "editoria": "brasil",
-      "quentura": 2,
       "tambemEm": [
         "g1",
-        "Estadão"
-      ]
-    },
-    {
-      "titulo": "Câmara dos EUA desafia veto de Trump à lei sobre transparência do caso Epstein",
-      "veiculo": "CartaCapital",
-      "editoria": "brasil",
-      "quentura": 2,
-      "tambemEm": [
-        "CNN Brasil",
-        "Poder360"
+        "BBC Brasil",
+        "R7"
       ]
     },
     {
       "titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
       "veiculo": "Estadão",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 Política",
+        "Folha",
+        "JOTA"
+      ]
+    },
+    {
+      "titulo": "Quina 7189 sorteia R$ 19 milhões hoje (17/12). Veja números",
+      "veiculo": "Metrópoles",
+      "editoria": "brasil",
+      "quentura": 3,
+      "tambemEm": [
+        "g1",
+        "InfoMoney"
+      ]
+    },
+    {
+      "titulo": "Dia de Sorte: confira o resultado do concurso 1375 sorteado nesta quinta-feira (17)",
+      "veiculo": "InfoMoney",
+      "editoria": "brasil",
+      "quentura": 3,
+      "tambemEm": [
+        "g1",
+        "Metrópoles"
+      ]
+    },
+    {
+      "titulo": "Lotofácil hoje, concurso 3857: confira o resultado sorteado nesta quinta-feira (17)",
+      "veiculo": "InfoMoney",
+      "editoria": "brasil",
+      "quentura": 3,
+      "tambemEm": [
+        "g1",
+        "Metrópoles"
+      ]
+    },
+    {
+      "titulo": "Padilha vai continuar ministro da Saúde, diz Lula",
+      "veiculo": "R7",
+      "quentura": 3,
+      "tambemEm": [
+        "g1",
+        "Valor Econômico",
+        "Correio Braziliense"
+      ]
+    },
+    {
+      "titulo": "Michelle declara apoio a Marinho na disputa pela presidência do Senado",
+      "veiculo": "Poder360",
+      "editoria": "brasil",
+      "quentura": 2,
+      "tambemEm": [
+        "Congresso em Foco",
+        "Valor Econômico"
+      ]
+    },
+    {
+      "titulo": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+      "veiculo": "Folha",
+      "editoria": "brasil",
       "quentura": 2,
       "tambemEm": [
         "g1 Política",
-        "R7"
+        "Estadão"
       ]
     },
     {
-      "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar",
-      "veiculo": "Poder360",
+      "titulo": "Reforma tributária: STF forma maioria para negar adiamento da aplicação da CBS e IBS",
+      "veiculo": "JOTA",
       "editoria": "brasil",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
-        "Congresso em Foco"
+        "CartaCapital",
+        "InfoMoney"
       ]
     },
     {
-      "titulo": "Moedas Globais: dólar cai com apetite por risco nos EUA; euro sobe após BCE",
-      "veiculo": "InfoMoney",
+      "titulo": "STF forma maioria a favor de súmula para evitar pautas-bomba",
+      "veiculo": "JOTA",
       "editoria": "brasil",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
+        "CartaCapital",
+        "InfoMoney"
+      ]
+    },
+    {
+      "titulo": "Na presença de Valdemar, Michelle Bolsonaro declara apoio a Marinho",
+      "veiculo": "Congresso em Foco",
+      "editoria": "brasil",
+      "quentura": 2,
+      "tambemEm": [
+        "Poder360",
+        "Valor Econômico"
+      ]
+    },
+    {
+      "titulo": "Michelle Bolsonaro declara apoio à candidatura de Rogério Marinho para presidência do Senado",
+      "veiculo": "Valor Econômico",
+      "quentura": 2,
+      "tambemEm": [
+        "Congresso em Foco",
         "Poder360"
       ]
     },
     {
-      "titulo": "Justiça da Argentina libera Cristina Kirchner de tornozeleira eletrônica e flexibiliza visitas",
-      "veiculo": "Folha",
+      "titulo": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+      "veiculo": "g1 Política",
       "editoria": "brasil",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
-        "Exame"
+        "Folha",
+        "Estadão"
       ]
     }
   ]
