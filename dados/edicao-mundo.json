@@ -1,22 +1,31 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-19T14:04:37.507Z",
+  "gerado": "2026-12-19T18:21:49.574Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 33,
-    "fonteLivre": 45,
-    "confirmadas": 1,
+    "pauta": 41,
+    "fonteLivre": 41,
+    "confirmadas": 3,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 5
+    "semFonte": 2
   },
   "fontes": {
-    "checadas": 30,
-    "responderam": 24,
+    "checadas": 29,
+    "responderam": 23,
     "entregando": 13,
-    "itens": 78,
+    "itens": 82,
     "lista": [
+      {
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "folhamundo",
@@ -36,6 +45,15 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
+        "itens": 10,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
@@ -45,19 +63,10 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
-        "itens": 8,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 8,
+        "tipo": "livre",
+        "id": "conversation",
+        "nome": "The Conversation",
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,16 +75,16 @@
         "tipo": "livre",
         "id": "ec-noticias",
         "nome": "Comissão Europeia",
-        "itens": 7,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
-        "itens": 5,
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 4,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -99,27 +108,18 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
         "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -142,15 +142,6 @@
         "ok": false,
         "respondeu": true,
         "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 406"
       },
       {
         "tipo": "livre",
@@ -194,8 +185,8 @@
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 415"
       },
       {
         "tipo": "livre",
@@ -253,8 +244,8 @@
       },
       {
         "tipo": "livre",
-        "id": "unicef-br",
-        "nome": "Unicef",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -262,8 +253,8 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "unicef-br",
+        "nome": "Unicef",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,15 +285,6 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Luigi Mangione condenado a 35 anos de prisão pela morte de um executivo nos EUA",
-      "veiculo": "Euronews",
-      "quentura": 2,
-      "tambemEm": [
-        "BBC Brasil",
-        "Folha Mundo"
-      ]
-    },
-    {
       "titulo": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
       "veiculo": "g1 Mundo",
       "editoria": "internacional",
@@ -318,24 +300,6 @@
       "quentura": 1,
       "tambemEm": [
         "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Justiça do Chile condena bombeiros a até 38 anos de prisão por incêndios que mataram 138 pessoas",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
-      ]
-    },
-    {
-      "titulo": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
       ]
     }
   ]
