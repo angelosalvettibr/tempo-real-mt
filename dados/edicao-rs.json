@@ -1,21 +1,21 @@
 {
   "uf": "rs",
   "estado": "Rio Grande do Sul",
-  "gerado": "2026-12-20T00:49:09.886Z",
+  "gerado": "2026-12-20T14:28:05.169Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 124,
-    "fonteLivre": 63,
-    "confirmadas": 20,
+    "pauta": 121,
+    "fonteLivre": 70,
+    "confirmadas": 21,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 80
+    "semFonte": 68
   },
   "fontes": {
-    "checadas": 42,
+    "checadas": 43,
     "responderam": 24,
     "entregando": 21,
-    "itens": 187,
+    "itens": 191,
     "lista": [
       {
         "tipo": "assessoria",
@@ -73,8 +73,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs-santamaria",
-        "nome": "Santa Maria",
+        "id": "gn-rs-canoas",
+        "nome": "Canoas",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -109,18 +109,9 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs-canoas",
-        "nome": "Canoas",
+        "id": "gn-rs-santamaria",
+        "nome": "Santa Maria",
         "itens": 11,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "sul21",
-        "nome": "Sul21",
-        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -129,7 +120,7 @@
         "tipo": "assessoria",
         "id": "poa",
         "nome": "Prefeitura de Porto Alegre",
-        "itens": 9,
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -138,7 +129,25 @@
         "tipo": "pauta",
         "id": "gn-rs-pelotas",
         "nome": "Pelotas",
-        "itens": 8,
+        "itens": 7,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "resgate",
+        "id": "sul21",
+        "nome": "Sul21",
+        "itens": 7,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "assessoria",
+        "id": "sema-rs",
+        "nome": "Sema-RS",
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -165,6 +174,15 @@
         "tipo": "assessoria",
         "id": "educacao-rs",
         "nome": "Secretaria de Educação do RS",
+        "itens": 5,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "assessoria",
+        "id": "camarapoa",
+        "nome": "Câmara de Porto Alegre",
         "itens": 4,
         "ok": true,
         "respondeu": true,
@@ -181,26 +199,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "seapi-rs",
-        "nome": "Agricultura RS",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
         "id": "ssp-rs",
         "nome": "Secretaria de Segurança do RS",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "sema-rs",
-        "nome": "Sema-RS",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -214,6 +214,24 @@
         "ok": false,
         "respondeu": true,
         "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "sul21",
+        "nome": "Sul21",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 403"
+      },
+      {
+        "tipo": "pauta",
+        "id": "matinal",
+        "nome": "Matinal",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 403"
       },
       {
         "tipo": "pauta",
@@ -235,21 +253,21 @@
       },
       {
         "tipo": "pauta",
-        "id": "matinal",
-        "nome": "Matinal",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 403"
-      },
-      {
-        "tipo": "pauta",
         "id": "brasil247rs",
         "nome": "Portal do Estado",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "fetch failed"
+      },
+      {
+        "tipo": "resgate",
+        "id": "matinal",
+        "nome": "Matinal",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "resgate",
@@ -261,13 +279,13 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "matinal",
-        "nome": "Matinal",
+        "tipo": "assessoria",
+        "id": "tce-rs",
+        "nome": "TCE-RS",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
       },
       {
         "tipo": "assessoria",
@@ -282,15 +300,6 @@
         "tipo": "assessoria",
         "id": "alrs",
         "nome": "Assembleia do RS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
-        "id": "tce-rs",
-        "nome": "TCE-RS",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -316,15 +325,6 @@
       },
       {
         "tipo": "assessoria",
-        "id": "camarapoa",
-        "nome": "Câmara de Porto Alegre",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
         "id": "fiergs",
         "nome": "Fiergs",
         "itens": 0,
@@ -336,6 +336,15 @@
         "tipo": "assessoria",
         "id": "farsul",
         "nome": "Farsul",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
+      },
+      {
+        "tipo": "assessoria",
+        "id": "seapi-rs",
+        "nome": "Agricultura RS",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -411,30 +420,79 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
-      "veiculo": "Sul21",
+      "titulo": "Prefeitura de Garibaldi não terá expediente no Natal e no Ano-Novo",
+      "veiculo": "NB Notícias",
       "editoria": "regional",
-      "quentura": 1,
+      "quentura": 3,
       "tambemEm": [
-        "Correio do Povo"
+        "Litoralmania",
+        "Paralelo 29"
       ]
     },
     {
       "titulo": "Serviços essenciais: Prefeitura de Santa Maria informa o que vai funcionar durante os feriados de Natal e de Ano Novo",
       "veiculo": "Paralelo 29",
       "editoria": "regional",
-      "quentura": 1,
+      "quentura": 3,
       "tambemEm": [
-        "PÁGINA DE POLÍCIA"
+        "NB Notícias",
+        "Litoralmania"
       ]
     },
     {
-      "titulo": "Carcaça de baleia-jubarte encalha em praia do RS e ainda não tem data para ser retirada",
+      "titulo": "O que abre e fecha em Torres durante o Natal e Ano Novo",
+      "veiculo": "Litoralmania",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "NB Notícias",
+        "Paralelo 29"
+      ]
+    },
+    {
+      "titulo": "O que abre e fecha em Torres durante o Natal e Ano Novo",
+      "veiculo": "Litoralmania",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "NB Notícias",
+        "Paralelo 29"
+      ]
+    },
+    {
+      "titulo": "Ex-servente vira médico aos 41 anos no RS",
+      "veiculo": "Correio do Povo Penedo",
+      "editoria": "regional",
+      "quentura": 1,
+      "tambemEm": [
+        "g1 RS"
+      ]
+    },
+    {
+      "titulo": "Dos canteiros de obras ao jaleco: conheça a história do ex-servente de obras que virou médico aos 41 anos no RS",
       "veiculo": "g1 RS",
       "editoria": "regional",
       "quentura": 1,
       "tambemEm": [
-        "GZH"
+        "Correio do Povo Penedo"
+      ]
+    },
+    {
+      "titulo": "Esquema de propina e fraude em contratos de saúde e mobilidade que afastou prefeito de Canoas tem alvos em SC",
+      "veiculo": "Camboriú News",
+      "editoria": "regional",
+      "quentura": 1,
+      "tambemEm": [
+        "O Cafezinho"
+      ]
+    },
+    {
+      "titulo": "Mulher de 38 anos é morta em São Leopoldo e companheiro é procurado pela polícia",
+      "veiculo": "Acontece no RS",
+      "editoria": "regional",
+      "quentura": 1,
+      "tambemEm": [
+        "Correio do Povo"
       ]
     },
     {
@@ -443,111 +501,68 @@
       "editoria": "regional",
       "quentura": 1,
       "tambemEm": [
-        "Rádio Alto Uruguai"
+        "Camboriú News"
       ]
     },
     {
-      "titulo": "Nota Informativa – Serviços públicos no fim de ano",
+      "titulo": "Prefeitura de Nova Santa Rita anuncia início da Linha do Trabalhador a partir do dia 1º de janeiro",
+      "veiculo": "Correio do Povo",
+      "editoria": "regional",
+      "quentura": 0,
+      "tambemEm": []
+    },
+    {
+      "titulo": "Prefeitura de Nova Santa Rita anuncia início da Linha do Trabalhador a partir do dia 1º de janeiro",
+      "veiculo": "Correio do Povo",
+      "editoria": "regional",
+      "quentura": 0,
+      "tambemEm": []
+    },
+    {
+      "titulo": "Prefeitura inaugura complexo esportivo no distrito de Maria Quitéria com novos espaços para diversas modalidades",
       "veiculo": "PÁGINA DE POLÍCIA",
       "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Paralelo 29"
-      ]
+      "quentura": 0,
+      "tambemEm": []
     },
     {
-      "titulo": "SAÚDE PÚBLICA | TCE barra pagamentos suspeitos à gestora do HU, mas mantém repasses para atendimento em Canoas",
-      "veiculo": "Notícias da Aldeia",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Prefeito de Canoas, Airton Souza é afastado do cargo em operação sobre suposto esquema de corrupção e lavagem de dinheiro",
-      "veiculo": "Rádio Alto Uruguai",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "O Cafezinho"
-      ]
-    },
-    {
-      "titulo": "TCE bloqueia pagamentos suspeitos para instituição investigada por irregularidades em Canoas",
-      "veiculo": "GZH",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Notícias da Aldeia"
-      ]
-    },
-    {
-      "titulo": "MP dá 3 dias para Prefeitura de SP comprovar segurança do Réveillon na Paulista",
-      "veiculo": "Terra",
+      "titulo": "Câmara de Bento Gonçalves está proibida de votar extinção do Ipurb até atender exigências legais",
+      "veiculo": "Leouve",
       "editoria": "regional",
       "quentura": 0,
       "tambemEm": []
     },
     {
-      "titulo": "MP dá 3 dias para Prefeitura de SP comprovar segurança do Réveillon na Paulista",
-      "veiculo": "Terra",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Mais de R$ 1,19 bilhão no caixa: veja quanto cada prefeitura da Região Central vai receber de FPM em 2027",
-      "veiculo": "Paralelo 29",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Motorista de carro roubado morre após bater em carreta durante perseguição policial na BR-392, no RS",
-      "veiculo": "PORTAL FARRAPO",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Mutirão de ginecologia deste sábado (19) agilizou exames e reduziu a fila de espera em Canoas",
-      "veiculo": "Notícias da Aldeia",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Prova prática do concurso da Prefeitura de Água Boa-MT é neste domingo (20): veja locais e horário",
-      "veiculo": "Imprensa 24h",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Música de religião de matriz africana escolhida por aluno é interrompida durante formatura em igreja no RS; veja VÍDEO do momento",
-      "veiculo": "g1 RS",
-      "editoria": "regional",
-      "quentura": 0,
-      "tambemEm": []
-    },
-    {
-      "titulo": "Confira a programação gratuita da Banda Municipal para o fim de ano",
+      "titulo": "Temporada de verão conta com cinco piscinas públicas em funcionamento",
       "veiculo": "Prefeitura de Porto Alegre",
       "editoria": "regional",
       "quentura": 0,
       "tambemEm": []
     },
     {
-      "titulo": "Confira a programação gratuita da Banda Municipal para o fim de ano",
-      "veiculo": "Prefeitura de Porto Alegre",
+      "titulo": "Escritor de Santa Maria do Herval é destaque com livros infantojuvenis",
+      "veiculo": "Jornal Dois Irmãos",
       "editoria": "regional",
       "quentura": 0,
       "tambemEm": []
     },
     {
-      "titulo": "Cartões do SER Família são extraviados e usados em compras que somam quase R$ 10 mil em MT",
-      "veiculo": "VG Notícias",
+      "titulo": "Prefeito se reúne com síndicos e moradores do Papagaio para discutir melhorias e obras na região",
+      "veiculo": "PÁGINA DE POLÍCIA",
+      "editoria": "regional",
+      "quentura": 0,
+      "tambemEm": []
+    },
+    {
+      "titulo": "Obras de construção do Convive avançam no bairro Papagaio",
+      "veiculo": "Arena de Notícias",
+      "editoria": "regional",
+      "quentura": 0,
+      "tambemEm": []
+    },
+    {
+      "titulo": "Teatro do Mar realiza mostras com adolescentes e idosos em Pontal do Paraná",
+      "veiculo": "Correio do Litoral",
       "editoria": "regional",
       "quentura": 0,
       "tambemEm": []

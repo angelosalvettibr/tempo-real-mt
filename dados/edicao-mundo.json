@@ -1,26 +1,35 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-20T00:46:05.965Z",
+  "gerado": "2026-12-20T14:22:39.587Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 36,
-    "fonteLivre": 38,
-    "confirmadas": 3,
+    "pauta": 37,
+    "fonteLivre": 28,
+    "confirmadas": 1,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 2
+    "semFonte": 4
   },
   "fontes": {
-    "checadas": 30,
-    "responderam": 23,
-    "entregando": 12,
-    "itens": 74,
+    "checadas": 31,
+    "responderam": 25,
+    "entregando": 10,
+    "itens": 65,
     "lista": [
       {
         "tipo": "livre",
         "id": "vaticano",
         "nome": "Vatican News",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "resgate",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -36,24 +45,6 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
-        "itens": 9,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 9,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
@@ -63,19 +54,10 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
-        "itens": 5,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
-        "itens": 5,
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -84,16 +66,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
-        "itens": 4,
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -108,9 +81,9 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
+        "tipo": "pauta",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -118,8 +91,17 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
+        "itens": 2,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "conversation",
+        "nome": "The Conversation",
         "itens": 1,
         "ok": true,
         "respondeu": true,
@@ -142,6 +124,15 @@
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 406"
+      },
+      {
+        "tipo": "livre",
+        "id": "onu",
+        "nome": "ONU News",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -185,8 +176,8 @@
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 415"
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -201,6 +192,15 @@
         "tipo": "livre",
         "id": "oms-news",
         "nome": "OMS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -235,15 +235,6 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
         "itens": 0,
@@ -262,8 +253,26 @@
       },
       {
         "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "usgs",
         "nome": "USGS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,21 +303,37 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Polícia da França prende 662 durante protestos contra aumento do custo de vida",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
+      "titulo": "Vídeo. Notícias do dia | 20 de dezembro 2026 - Tarde",
+      "veiculo": "Euronews.com",
       "quentura": 1,
       "tambemEm": [
-        "© Thibault Camus / AP Photo"
+        "Euronews"
       ]
     },
     {
-      "titulo": "'Natal do povo': novos protestos contra alto custo de vida preocupam autoridades e donos de lojas na França",
-      "veiculo": "© Thibault Camus / AP Photo",
+      "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+      "veiculo": "g1 Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "Folha Mundo"
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Vídeo. Notícias do dia | 19 de dezembro 2026 - Noite",
+      "veiculo": "Euronews",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
       ]
     }
   ]
