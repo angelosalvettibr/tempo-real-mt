@@ -1,36 +1,36 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-21T17:52:51.396Z",
+  "gerado": "2026-12-22T00:27:21.009Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 39,
-    "fonteLivre": 34,
+    "pauta": 44,
+    "fonteLivre": 41,
     "confirmadas": 0,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 8
+    "semFonte": 10
   },
   "fontes": {
     "checadas": 30,
-    "responderam": 24,
+    "responderam": 23,
     "entregando": 13,
-    "itens": 73,
+    "itens": 85,
     "lista": [
       {
-        "tipo": "livre",
-        "id": "vaticano",
-        "nome": "Vatican News",
+        "tipo": "resgate",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 12,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 11,
+        "tipo": "livre",
+        "id": "vaticano",
+        "nome": "Vatican News",
+        "itens": 12,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -48,7 +48,16 @@
         "tipo": "pauta",
         "id": "folhamundo",
         "nome": "Folha Mundo",
-        "itens": 9,
+        "itens": 10,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "nasa",
+        "nome": "NASA",
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -57,7 +66,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 6,
+        "itens": 8,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -73,18 +82,9 @@
       },
       {
         "tipo": "livre",
-        "id": "nasa",
-        "nome": "NASA",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "ec-noticias",
         "nome": "Comissão Europeia",
-        "itens": 4,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -93,7 +93,7 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 3,
+        "itens": 4,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -102,7 +102,7 @@
         "tipo": "livre",
         "id": "onu",
         "nome": "ONU News",
-        "itens": 3,
+        "itens": 4,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -111,7 +111,7 @@
         "tipo": "livre",
         "id": "globalvoices-en",
         "nome": "Global Voices (EN)",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -168,7 +168,7 @@
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 429"
+        "erro": "HTTP 404"
       },
       {
         "tipo": "livre",
@@ -185,8 +185,8 @@
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 415"
       },
       {
         "tipo": "livre",
@@ -253,8 +253,8 @@
       },
       {
         "tipo": "livre",
-        "id": "unicef-br",
-        "nome": "Unicef",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -262,8 +262,8 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "unicef-br",
+        "nome": "Unicef",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,29 +294,17 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Britânico que drogou e submeteu esposa a estupros por 13 anos é condenado a prisão perpétua",
+      "titulo": "Conselho de Segurança recomenda Catherine Pollard para chefe interina da ONU",
       "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 3,
-      "tambemEm": [
-        "BBC Brasil",
-        "g1 Mundo",
-        "Euronews.com"
-      ]
-    },
-    {
-      "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é condenado à prisão perpétua",
-      "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 2,
       "tambemEm": [
-        "Folha Mundo",
         "g1 Mundo"
       ]
     },
     {
-      "titulo": "Britânico é condenado à prisão perpétua por dopar esposa e permitir que outros a estuprassem",
-      "veiculo": "g1 Mundo",
+      "titulo": "Britânico que dopou e estuprou esposa é condenado à prisão perpétua em caso similar ao de Pelicot",
+      "veiculo": "© CPS/PA via AP",
       "editoria": "internacional",
       "quentura": 2,
       "tambemEm": [
@@ -325,46 +313,76 @@
       ]
     },
     {
-      "titulo": "Reino Unido condena homem a prisão perpétua após 13 anos de abusos à mulher",
-      "veiculo": "Euronews.com",
-      "quentura": 1,
+      "titulo": "'Mergulhou nas profundezas da depravação': Britânico que dopava e abusava da esposa é condenado à prisão perpétua",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 2,
       "tambemEm": [
+        "© CPS/PA via AP",
         "Folha Mundo"
       ]
     },
     {
-      "titulo": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews.com"
-      ]
-    },
-    {
-      "titulo": "Chanceler da França é o primeiro a entrar em Gaza desde início da guerra",
+      "titulo": "Britânico que drogou e submeteu esposa a estupros por 13 anos é condenado a prisão perpétua",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
-        "AP Photo/Majdi Mohammed - Majdi Mohammed"
-      ]
-    },
-    {
-      "titulo": "OpenAI suspende experiência após agentes de IA criarem casamento virtual",
-      "veiculo": "Euronews.com",
-      "quentura": 1,
-      "tambemEm": [
+        "© CPS/PA via AP",
         "BBC Brasil"
       ]
     },
     {
-      "titulo": "Francês Jean-Noël Barrot é o primeiro chanceler a entrar em Gaza desde o início da guerra",
-      "veiculo": "AP Photo/Majdi Mohammed - Majdi Mohammed",
+      "titulo": "Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
+      "veiculo": "g1 Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
         "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Conselho de Segurança da ONU escolhe guianesa Catherine Pollard como secretária-geral interina em meio a impasse",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Macron visita Líbano para apoiar tropas francesas e a estabilidade regional",
+      "veiculo": "Euronews.com",
+      "quentura": 1,
+      "tambemEm": [
+        "Yoan Valat/Pool EPA via AP - Yoan Valat"
+      ]
+    },
+    {
+      "titulo": "Idosa de 91 anos é despejada de apartamento e vira símbolo da crise habitacional na Grécia",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "© Pixabay"
+      ]
+    },
+    {
+      "titulo": "Mulher de 91 anos é despejada de apartamento e vira símbolo da crise habitacional na Grécia",
+      "veiculo": "© Pixabay",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Macron comemora 49 anos com militares franceses no Líbano em meio a tensões com Hezbollah",
+      "veiculo": "Yoan Valat/Pool EPA via AP - Yoan Valat",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
       ]
     }
   ]
