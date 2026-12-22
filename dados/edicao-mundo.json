@@ -1,22 +1,31 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-22T00:27:21.009Z",
+  "gerado": "2026-12-22T15:50:50.336Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 44,
-    "fonteLivre": 41,
-    "confirmadas": 0,
+    "pauta": 46,
+    "fonteLivre": 49,
+    "confirmadas": 1,
     "publicadas": 0,
     "resgatadas": 0,
     "semFonte": 10
   },
   "fontes": {
     "checadas": 30,
-    "responderam": 23,
+    "responderam": 24,
     "entregando": 13,
-    "itens": 85,
+    "itens": 95,
     "lista": [
+      {
+        "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "resgate",
         "id": "euronews",
@@ -30,7 +39,7 @@
         "tipo": "livre",
         "id": "vaticano",
         "nome": "Vatican News",
-        "itens": 12,
+        "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -39,15 +48,6 @@
         "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -63,10 +63,10 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 8,
+        "tipo": "livre",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -75,16 +75,16 @@
         "tipo": "livre",
         "id": "conversation",
         "nome": "The Conversation",
-        "itens": 5,
+        "itens": 8,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
-        "itens": 5,
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -93,7 +93,7 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 4,
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -109,17 +109,17 @@
       },
       {
         "tipo": "livre",
-        "id": "globalvoices-en",
-        "nome": "Global Voices (EN)",
-        "itens": 2,
+        "id": "usgs",
+        "nome": "USGS",
+        "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
+        "id": "globalvoices-en",
+        "nome": "Global Voices (EN)",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -163,8 +163,8 @@
       },
       {
         "tipo": "livre",
-        "id": "wikinews-es",
-        "nome": "Wikinoticias",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -172,8 +172,8 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "wikinews-es",
+        "nome": "Wikinoticias",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -185,8 +185,8 @@
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 415"
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -294,10 +294,73 @@
   "circulando": [],
   "pautas": [
     {
+      "titulo": "Argentina: tribunal lê hoje sentença sobre morte de Maradona",
+      "veiculo": "Euronews.com",
+      "quentura": 2,
+      "tambemEm": [
+        "RFI Brasil",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Tribunal argentino condena membros da equipe médica de Diego Maradona por homicídio",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Sentença sobre a morte de Maradona pode abrir novas investigações e reforçar sistema de saúde",
+      "veiculo": "RFI Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Militares dos EUA realizam exercícios perto da Baía de Guantánamo, em Cuba, em meio ao aumento da tensão",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Burocrata, experiente, esperança para crise: quem é Catherine Pollard, nova secretária-geral interina da ONU",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
       "titulo": "Conselho de Segurança recomenda Catherine Pollard para chefe interina da ONU",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
-      "quentura": 2,
+      "quentura": 1,
       "tambemEm": [
         "g1 Mundo"
       ]
@@ -306,83 +369,18 @@
       "titulo": "Britânico que dopou e estuprou esposa é condenado à prisão perpétua em caso similar ao de Pelicot",
       "veiculo": "© CPS/PA via AP",
       "editoria": "internacional",
-      "quentura": 2,
+      "quentura": 1,
       "tambemEm": [
-        "BBC Brasil",
-        "Folha Mundo"
+        "BBC Brasil"
       ]
     },
     {
       "titulo": "'Mergulhou nas profundezas da depravação': Britânico que dopava e abusava da esposa é condenado à prisão perpétua",
       "veiculo": "BBC Brasil",
       "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "© CPS/PA via AP",
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Britânico que drogou e submeteu esposa a estupros por 13 anos é condenado a prisão perpétua",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "© CPS/PA via AP",
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "Burocrata, experiente, esperança para crise: quem é Catherine Pollard, escolhida como secretária-geral interina da ONU",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Conselho de Segurança da ONU escolhe guianesa Catherine Pollard como secretária-geral interina em meio a impasse",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Macron visita Líbano para apoiar tropas francesas e a estabilidade regional",
-      "veiculo": "Euronews.com",
-      "quentura": 1,
-      "tambemEm": [
-        "Yoan Valat/Pool EPA via AP - Yoan Valat"
-      ]
-    },
-    {
-      "titulo": "Idosa de 91 anos é despejada de apartamento e vira símbolo da crise habitacional na Grécia",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "© Pixabay"
-      ]
-    },
-    {
-      "titulo": "Mulher de 91 anos é despejada de apartamento e vira símbolo da crise habitacional na Grécia",
-      "veiculo": "© Pixabay",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Macron comemora 49 anos com militares franceses no Líbano em meio a tensões com Hezbollah",
-      "veiculo": "Yoan Valat/Pool EPA via AP - Yoan Valat",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews.com"
+        "© CPS/PA via AP"
       ]
     }
   ]
