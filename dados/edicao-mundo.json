@@ -1,22 +1,31 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-23T15:45:42.858Z",
+  "gerado": "2026-12-23T22:53:14.929Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 47,
-    "fonteLivre": 50,
-    "confirmadas": 3,
+    "pauta": 44,
+    "fonteLivre": 53,
+    "confirmadas": 1,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 5
+    "semFonte": 7
   },
   "fontes": {
     "checadas": 30,
-    "responderam": 24,
-    "entregando": 14,
+    "responderam": 25,
+    "entregando": 13,
     "itens": 97,
     "lista": [
+      {
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "bbcbrasil",
@@ -36,15 +45,6 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "livre",
         "id": "vaticano",
         "nome": "Vatican News",
@@ -57,7 +57,7 @@
         "tipo": "livre",
         "id": "nasa",
         "nome": "NASA",
-        "itens": 10,
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,16 +66,16 @@
         "tipo": "livre",
         "id": "ec-noticias",
         "nome": "Comissão Europeia",
-        "itens": 10,
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 8,
+        "tipo": "livre",
+        "id": "onu",
+        "nome": "ONU News",
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -90,10 +90,28 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 6,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 4,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "globalvoices-en",
+        "nome": "Global Voices (EN)",
+        "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -102,7 +120,7 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 3,
+        "itens": 2,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -117,33 +135,6 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "globalvoices-en",
-        "nome": "Global Voices (EN)",
-        "itens": 2,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 2,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
-        "itens": 1,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "pauta",
         "id": "dw",
         "nome": "DW Brasil",
@@ -153,13 +144,13 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "euronews",
-        "nome": "Euronews",
+        "tipo": "livre",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
         "itens": 0,
         "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 406"
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -172,21 +163,21 @@
       },
       {
         "tipo": "livre",
-        "id": "scidev",
-        "nome": "SciDev.Net",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "eeas-pt",
         "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "scidev",
+        "nome": "SciDev.Net",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -208,8 +199,8 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -217,8 +208,8 @@
       },
       {
         "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -244,26 +235,8 @@
       },
       {
         "tipo": "livre",
-        "id": "voa-pt",
-        "nome": "Voz da América",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -280,8 +253,35 @@
       },
       {
         "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "irini-news",
         "nome": "Operação EUNAVFOR MED Irini",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "voa-pt",
+        "nome": "Voz da América",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,46 +294,69 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Flávio Bolsonaro é alvo de investigação da polícia brasileira a esquema de lavagem de dinheiro",
-      "veiculo": "Euronews",
+      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
       "quentura": 2,
+      "tambemEm": [
+        "Euronews",
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "Euronews",
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Notícias do dia | 23 de dezembro 2026 - Noite",
+      "veiculo": "Euronews",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "BBC Brasil",
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "França antecipa eleição presidencial de 2027 em uma semana",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "AP - Jean-Francois Badias"
+      ]
+    },
+    {
+      "titulo": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Filipinas confirmam ex-comediante Sotto como novo vice-presidente",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
       "tambemEm": [
         "BBC Brasil"
       ]
     },
     {
-      "titulo": "Apoiadores do Hezbollah intensificam mobilização e incendeiam pinheiro de Natal em Beirute",
-      "veiculo": "AP Photo/Hussein Malla - Hussein Malla",
+      "titulo": "França antecipa eleição presidencial para evitar conflito com manifestações de 1º de maio",
+      "veiculo": "AP - Jean-Francois Badias",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
-        "Euronews"
-      ]
-    },
-    {
-      "titulo": "Apoiantes do Hezbollah incendeiam pneus e cortam estradas principais entre Beirute e Bekaa",
-      "veiculo": "Euronews",
-      "quentura": 1,
-      "tambemEm": [
-        "AP Photo/Hussein Malla - Hussein Malla"
-      ]
-    },
-    {
-      "titulo": "PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
-      ]
-    },
-    {
-      "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Euronews"
+        "Folha Mundo"
       ]
     }
   ]
