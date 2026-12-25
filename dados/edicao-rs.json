@@ -1,22 +1,31 @@
 {
   "uf": "rs",
   "estado": "Rio Grande do Sul",
-  "gerado": "2026-12-25T15:46:34.838Z",
+  "gerado": "2026-12-25T22:52:33.005Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 120,
-    "fonteLivre": 53,
-    "confirmadas": 19,
+    "pauta": 117,
+    "fonteLivre": 65,
+    "confirmadas": 17,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 73
+    "semFonte": 67
   },
   "fontes": {
-    "checadas": 42,
+    "checadas": 43,
     "responderam": 24,
     "entregando": 21,
-    "itens": 173,
+    "itens": 182,
     "lista": [
+      {
+        "tipo": "assessoria",
+        "id": "camara-caxias",
+        "nome": "Câmara de Caxias do Sul",
+        "itens": 15,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "g1rs",
@@ -81,6 +90,15 @@
         "erro": null
       },
       {
+        "tipo": "resgate",
+        "id": "gzh",
+        "nome": "GZH",
+        "itens": 11,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "assessoria",
         "id": "defesacivil-rs",
         "nome": "Defesa Civil do RS",
@@ -91,26 +109,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "sul21",
-        "nome": "Sul21",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "gn-rs-pelotas",
         "nome": "Pelotas",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "resgate",
-        "id": "gzh",
-        "nome": "GZH",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -126,19 +126,19 @@
         "erro": null
       },
       {
-        "tipo": "assessoria",
-        "id": "saude-rs",
-        "nome": "Secretaria de Saúde do RS",
-        "itens": 7,
+        "tipo": "resgate",
+        "id": "sul21",
+        "nome": "Sul21",
+        "itens": 9,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "gn-rs-canoas",
-        "nome": "Canoas",
-        "itens": 6,
+        "tipo": "assessoria",
+        "id": "saude-rs",
+        "nome": "Secretaria de Saúde do RS",
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -162,6 +162,15 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "gn-rs-canoas",
+        "nome": "Canoas",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "assessoria",
         "id": "gov-rs",
         "nome": "Governo do RS",
@@ -174,15 +183,6 @@
         "tipo": "assessoria",
         "id": "mprs",
         "nome": "MPRS",
-        "itens": 3,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "seapi-rs",
-        "nome": "Agricultura RS",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -217,12 +217,12 @@
       },
       {
         "tipo": "pauta",
-        "id": "correiodopovo",
-        "nome": "Correio do Povo",
+        "id": "sul21",
+        "nome": "Sul21",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "HTTP 403"
       },
       {
         "tipo": "pauta",
@@ -244,21 +244,21 @@
       },
       {
         "tipo": "pauta",
-        "id": "brasil247rs",
-        "nome": "Portal do Estado",
+        "id": "correiodopovo",
+        "nome": "Correio do Povo",
         "itens": 0,
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 404"
       },
       {
-        "tipo": "resgate",
+        "tipo": "pauta",
         "id": "brasil247rs",
         "nome": "Portal do Estado",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 404"
       },
       {
         "tipo": "resgate",
@@ -270,9 +270,18 @@
         "erro": null
       },
       {
+        "tipo": "resgate",
+        "id": "brasil247rs",
+        "nome": "Portal do Estado",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "assessoria",
-        "id": "alrs",
-        "nome": "Assembleia do RS",
+        "id": "tce-rs",
+        "nome": "TCE-RS",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -280,8 +289,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "tce-rs",
-        "nome": "TCE-RS",
+        "id": "alrs",
+        "nome": "Assembleia do RS",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -334,6 +343,15 @@
       },
       {
         "tipo": "assessoria",
+        "id": "seapi-rs",
+        "nome": "Agricultura RS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
+      },
+      {
+        "tipo": "assessoria",
         "id": "emater",
         "nome": "Emater",
         "itens": 0,
@@ -363,15 +381,6 @@
         "tipo": "assessoria",
         "id": "camara-santoangelo",
         "nome": "Câmara de Santo Ângelo",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
-        "id": "camara-caxias",
-        "nome": "Câmara de Caxias do Sul",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -411,186 +420,182 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Pelotas abre seletivo para merendeiras com 50 vagas até 31/12",
-      "veiculo": "Imprensa 24h",
-      "editoria": "regional",
-      "quentura": 7,
-      "tambemEm": [
-        "Monster Concursos",
-        "Meu Preparatório",
-        "Qconcursos Folha Dirigida"
-      ]
-    },
-    {
-      "titulo": "Pelotas RS abre seleção: 50 merendeiras",
-      "veiculo": "Monster Concursos",
+      "titulo": "Professora morre arrastada por correnteza durante temporal no RS",
+      "veiculo": "força do vale",
       "editoria": "regional",
       "quentura": 5,
       "tambemEm": [
-        "Meu Preparatório",
-        "Qconcursos Folha Dirigida",
-        "Concursos no Brasil"
+        "g1 RS",
+        "NB Notícias",
+        "Folha de S.Paulo"
       ]
     },
     {
-      "titulo": "Pelotas (RS) abre dois processos seletivos com 90 vagas para Professor I e Merendeira",
-      "veiculo": "Meu Preparatório",
+      "titulo": "Professora morre arrastada pela correnteza em Rosário do Sul",
+      "veiculo": "NB Notícias",
       "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Monster Concursos",
-        "Qconcursos Folha Dirigida",
-        "Imprensa 24h"
-      ]
-    },
-    {
-      "titulo": "Município de Pelotas RS abre processo seletivo com 50 vagas",
-      "veiculo": "Qconcursos Folha Dirigida",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Monster Concursos",
-        "Meu Preparatório",
-        "Imprensa 24h"
-      ]
-    },
-    {
-      "titulo": "Inmet emite alerta vermelho de acumulado de chuva para RS nesta sexta",
-      "veiculo": "SBT News",
-      "editoria": "regional",
-      "quentura": 3,
-      "tambemEm": [
-        "Jovem Pan",
-        "BandNews",
-        "Correio do Povo"
-      ]
-    },
-    {
-      "titulo": "Pelotas RS abre PSS com 90 vagas para Professor I e Merendeira; inscrições de 25 a 31 de dezembro",
-      "veiculo": "Imprensa 24h",
-      "editoria": "regional",
-      "quentura": 3,
-      "tambemEm": [
-        "Monster Concursos",
-        "Meu Preparatório",
-        "Qconcursos Folha Dirigida"
-      ]
-    },
-    {
-      "titulo": "Temporais destelham casas e deixam 148 mil clientes sem energia no RS",
-      "veiculo": "Sul21",
-      "editoria": "regional",
-      "quentura": 3,
+      "quentura": 5,
       "tambemEm": [
         "g1 RS",
-        "GZH",
-        "Correio do Povo"
+        "força do vale",
+        "Folha de S.Paulo"
       ]
     },
     {
-      "titulo": "Arroz, feijão, frango, salsichão, farofa, salada, frutas e panetone. Esse foi o cardápio da ceia de Natal no Restaurante Popular, na Avenida Boqueirão, em Canoas. A inciativa serviu 300 pessoas, entre crianças e adultos, nesta quinta-feira (24), véspera de um",
-      "veiculo": "Instagram",
-      "editoria": "regional",
-      "quentura": 3,
+      "titulo": "Professora morre após ser arrastada pela correnteza em Rosário do Sul",
+      "veiculo": "Correio do Povo",
+      "quentura": 5,
       "tambemEm": [
-        "Notícias da Aldeia",
-        "Correio do Povo",
-        "Timoneiro"
+        "g1 RS",
+        "força do vale",
+        "NB Notícias"
       ]
     },
     {
-      "titulo": "Natal terá chuva intensa, calor e risco de temporais em parte do RS",
-      "veiculo": "Sul21",
+      "titulo": "Professora morre arrastada pela correnteza durante temporal no interior do RS",
+      "veiculo": "g1 RS",
       "editoria": "regional",
-      "quentura": 2,
+      "quentura": 5,
       "tambemEm": [
-        "Sul 21",
-        "Correio do Povo"
-      ]
-    },
-    {
-      "titulo": "Natal terá chuva intensa, calor e risco de temporais em parte do RS",
-      "veiculo": "Sul 21",
-      "editoria": "regional",
-      "quentura": 2,
-      "tambemEm": [
-        "Sul21",
-        "Correio do Povo"
+        "força do vale",
+        "NB Notícias",
+        "Folha de S.Paulo"
       ]
     },
     {
       "titulo": "Temporais deixam dois feridos e mais de 75 mil sem luz durante o feriado de Natal no RS",
       "veiculo": "g1 RS",
       "editoria": "regional",
-      "quentura": 2,
+      "quentura": 5,
       "tambemEm": [
-        "Sul21",
+        "GZH",
+        "VEJA",
         "Correio do Povo"
       ]
     },
     {
-      "titulo": "NATAL DE ACOLHIMENTO | Ceia solidária no Restaurante Popular da Boqueirão leva afeto, dignidade e espírito de família a cerca de 300 pessoas",
-      "veiculo": "Notícias da Aldeia",
+      "titulo": "Temporais afetam 15 mil pessoas e deixam dois feridos durante o feriado de Natal no RS",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "GZH",
+        "VEJA",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Temporal causa uma morte, deixa dois feridos e provoca estragos no RS",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "Sul 21",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Temporal causa uma morte, deixa dois feridos e provoca estragos no RS",
+      "veiculo": "GZH",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "Sul 21",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Temporal deixa dois feridos em Rolante e provoca queda de árvores na cidade de Taquara",
+      "veiculo": "Correio do Povo",
+      "quentura": 3,
+      "tambemEm": [
+        "g1 RS",
+        "GZH"
+      ]
+    },
+    {
+      "titulo": "Temporais provocam estragos no RS e causam morte em Rosário do Sul",
+      "veiculo": "Sul 21",
+      "quentura": 2,
+      "tambemEm": [
+        "GZH"
+      ]
+    },
+    {
+      "titulo": "Cidade do RS registra 44,3ºC e tem a temperatura mais alta do Brasil na véspera de Natal",
+      "veiculo": "g1 RS",
       "editoria": "regional",
       "quentura": 2,
       "tambemEm": [
-        "Instagram",
+        "Agora Litoral",
         "Correio do Povo"
       ]
     },
     {
-      "titulo": "Calor de até 40ºC pode provocar chuva forte e temporais localizados no Natal no RS",
+      "titulo": "RS tem cerca de 55 mil clientes sem luz no fim da manhã de Natal após temporais",
       "veiculo": "Correio do Povo",
       "quentura": 2,
       "tambemEm": [
-        "Sul21",
+        "g1 RS",
+        "VEJA"
+      ]
+    },
+    {
+      "titulo": "Pelotas abre seletivo para merendeiras com 50 vagas até 31/12",
+      "veiculo": "Imprensa 24h",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Monster Concursos",
+        "PCI Concursos"
+      ]
+    },
+    {
+      "titulo": "Pelotas RS abre seleção: 50 merendeiras",
+      "veiculo": "Monster Concursos",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Imprensa 24h"
+      ]
+    },
+    {
+      "titulo": "Pelotas RS abre PSS com 90 vagas para Professor I e Merendeira; inscrições de 25 a 31 de dezembro",
+      "veiculo": "Imprensa 24h",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Monster Concursos",
+        "Agência Sertão"
+      ]
+    },
+    {
+      "titulo": "Véspera de Natal tem temporais, vendavais de quase 100 km/h e chuva volumosa no RS",
+      "veiculo": "Agora Litoral",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "g1 RS",
         "Sul 21"
       ]
     },
     {
-      "titulo": "Temporais desta quinta-feira deixam 148 mil clientes sem energia em todo o Estado",
-      "veiculo": "Correio do Povo",
-      "quentura": 2,
+      "titulo": "Cachorro é resgatado pelos bombeiros no RS após ficar preso entre muro e parede no dia de Natal",
+      "veiculo": "Diário de Santa Maria",
+      "editoria": "regional",
+      "quentura": 1,
       "tambemEm": [
-        "Sul21",
         "g1 RS"
       ]
     },
     {
-      "titulo": "Ceia Especial de Natal é realizada para cerca de 300 pessoas no Restaurante Popular, em Canoas",
-      "veiculo": "Correio do Povo",
-      "editoria": "regional",
-      "quentura": 2,
-      "tambemEm": [
-        "Instagram",
-        "Notícias da Aldeia"
-      ]
-    },
-    {
-      "titulo": "Santa Maria confirma caso de Mpox e prevê vacinação para grupos de risco",
-      "veiculo": "Terra",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "Paralelo 29"
-      ]
-    },
-    {
-      "titulo": "Bahia em obras: a água transforma o Estado",
+      "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
       "veiculo": "PÁGINA DE POLÍCIA",
       "editoria": "regional",
       "quentura": 1,
       "tambemEm": [
-        "Arena de Notícias"
-      ]
-    },
-    {
-      "titulo": "Natal com máximas de 33°C a 41°C: veja a previsão para as 27 capitais",
-      "veiculo": "InfoMoney",
-      "editoria": "regional",
-      "quentura": 1,
-      "tambemEm": [
-        "GZH"
+        "Sul 21"
       ]
     }
   ]
