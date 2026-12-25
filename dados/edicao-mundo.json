@@ -1,26 +1,35 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-24T22:47:11.912Z",
+  "gerado": "2026-12-25T15:42:23.832Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 43,
-    "fonteLivre": 45,
-    "confirmadas": 5,
+    "pauta": 45,
+    "fonteLivre": 31,
+    "confirmadas": 6,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 7
+    "semFonte": 8
   },
   "fontes": {
     "checadas": 31,
     "responderam": 25,
     "entregando": 13,
-    "itens": 88,
+    "itens": 76,
     "lista": [
       {
         "tipo": "pauta",
         "id": "folhamundo",
         "nome": "Folha Mundo",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "resgate",
+        "id": "euronews",
+        "nome": "Euronews",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -36,37 +45,28 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "euronews",
-        "nome": "Euronews",
-        "itens": 11,
+        "tipo": "pauta",
+        "id": "bbcbrasil",
+        "nome": "BBC Brasil",
+        "itens": 8,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "pauta",
-        "id": "bbcbrasil",
-        "nome": "BBC Brasil",
-        "itens": 10,
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "ec-noticias",
-        "nome": "Comissão Europeia",
-        "itens": 9,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
-        "itens": 8,
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -81,27 +81,9 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 5,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
-        "itens": 5,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
+        "id": "onu",
+        "nome": "ONU News",
         "itens": 3,
         "ok": true,
         "respondeu": true,
@@ -118,8 +100,17 @@
       },
       {
         "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
+        "itens": 2,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ec-noticias",
+        "nome": "Comissão Europeia",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -130,6 +121,15 @@
         "id": "usgs",
         "nome": "USGS",
         "itens": 2,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "conversation",
+        "nome": "The Conversation",
+        "itens": 1,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -244,15 +244,6 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
         "itens": 0,
@@ -271,8 +262,8 @@
       },
       {
         "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -282,6 +273,15 @@
         "tipo": "livre",
         "id": "irini-news",
         "nome": "Operação EUNAVFOR MED Irini",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -303,8 +303,27 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "ASSISTA: Papa Leão XIV celebra Missa do Galo",
-      "veiculo": "g1 Mundo",
+      "titulo": "Papa Leão 14 pede paz e lamenta 'fios emaranhados' do mundo em Missa do Galo no Vaticano",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 3,
+      "tambemEm": [
+        "© AP Photo - Alessandra Tarantino",
+        "g1 Mundo",
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Ucrânia e aliados pedem à Rússia extensão de tréguas de Natal até janeiro",
+      "veiculo": "Euronews.com",
+      "quentura": 2,
+      "tambemEm": [
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "A ligação histórica entre o El Niño e o Natal",
+      "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -312,6 +331,33 @@
       ]
     },
     {
+      "titulo": "Em mensagem de Natal, Leão 14 alerta para riscos da IA e sofrimento em Gaza, na Ucrânia e no Sudão",
+      "veiculo": "Folha Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "© AP Photo - Alessandra Tarantino"
+      ]
+    },
+    {
+      "titulo": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
+      "veiculo": "RFI Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Rússia e Ucrânia iniciam trégua de Natal após onda de ataques",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
       "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
@@ -321,48 +367,12 @@
       ]
     },
     {
-      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 Mundo"
-      ]
-    },
-    {
       "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
       "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
         "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Rússia e Ucrânia se acusam de violação de cessar-fogo de Natal; Zelenski pede extensão",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 Mundo"
       ]
     }
   ]
