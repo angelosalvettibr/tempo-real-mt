@@ -1,24 +1,33 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-25T22:47:53.127Z",
+  "gerado": "2026-12-26T14:54:05.162Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 47,
-    "fonteLivre": 21,
-    "confirmadas": 7,
+    "pauta": 43,
+    "fonteLivre": 20,
+    "confirmadas": 2,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 7
+    "semFonte": 8
   },
   "fontes": {
-    "checadas": 30,
+    "checadas": 31,
     "responderam": 24,
     "entregando": 11,
-    "itens": 68,
+    "itens": 63,
     "lista": [
       {
         "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "resgate",
         "id": "euronews",
         "nome": "Euronews",
         "itens": 12,
@@ -37,24 +46,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
-        "itens": 11,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 9,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
         "itens": 8,
@@ -64,18 +55,18 @@
       },
       {
         "tipo": "pauta",
-        "id": "g1mundo",
-        "nome": "g1 Mundo",
+        "id": "rfi",
+        "nome": "RFI Brasil",
         "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
-        "itens": 3,
+        "tipo": "pauta",
+        "id": "g1mundo",
+        "nome": "g1 Mundo",
+        "itens": 4,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -93,6 +84,15 @@
         "tipo": "livre",
         "id": "globalvoices-en",
         "nome": "Global Voices (EN)",
+        "itens": 2,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "nasa",
+        "nome": "NASA",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -126,9 +126,18 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "euronews",
+        "nome": "Euronews",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 406"
+      },
+      {
         "tipo": "livre",
-        "id": "globalvoices-pt",
-        "nome": "Global Voices",
+        "id": "onu",
+        "nome": "ONU News",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -136,21 +145,12 @@
       },
       {
         "tipo": "livre",
-        "id": "wikinews-es",
-        "nome": "Wikinoticias",
+        "id": "globalvoices-pt",
+        "nome": "Global Voices",
         "itens": 0,
         "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 429"
-      },
-      {
-        "tipo": "livre",
-        "id": "nasa",
-        "nome": "NASA",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 429"
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "livre",
@@ -163,12 +163,21 @@
       },
       {
         "tipo": "livre",
+        "id": "wikinews-es",
+        "nome": "Wikinoticias",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
         "id": "scidev",
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "HTTP 415"
       },
       {
         "tipo": "livre",
@@ -253,8 +262,8 @@
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -271,8 +280,8 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -294,8 +303,35 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques",
-      "veiculo": "Folha Mundo",
+      "titulo": "Tempestades devastam capital da República Democrática do Congo e deixam mais de cem mortos",
+      "veiculo": "AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi",
+      "editoria": "internacional",
+      "quentura": 2,
+      "tambemEm": [
+        "Folha Mundo",
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Ataque do Boko Haram mata 56 soldados e fere 145 no Chade",
+      "veiculo": "Euronews.com",
+      "quentura": 1,
+      "tambemEm": [
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+      "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -303,8 +339,26 @@
       ]
     },
     {
-      "titulo": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
-      "veiculo": "BBC Brasil",
+      "titulo": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Euronews.com"
+      ]
+    },
+    {
+      "titulo": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
+      "veiculo": "Folha Mundo",
       "editoria": "internacional",
       "quentura": 1,
       "tambemEm": [
@@ -318,42 +372,6 @@
       "quentura": 1,
       "tambemEm": [
         "AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi"
-      ]
-    },
-    {
-      "titulo": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "Tempestades devastam capital da República Democrática do Congo e deixam mais de cem mortos",
-      "veiculo": "AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Em mensagem de Natal, Leão 14 alerta para riscos da IA e sofrimento em Gaza, na Ucrânia e no Sudão",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "© AP Photo - Alessandra Tarantino"
-      ]
-    },
-    {
-      "titulo": "Papa Leão 14 pede paz e lamenta 'fios emaranhados' do mundo em Missa do Galo no Vaticano",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "© AP Photo - Alessandra Tarantino"
       ]
     }
   ]
