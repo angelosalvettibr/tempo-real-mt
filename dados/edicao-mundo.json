@@ -1,31 +1,22 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-26T14:54:05.162Z",
+  "gerado": "2026-12-26T21:42:38.517Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 43,
-    "fonteLivre": 20,
-    "confirmadas": 2,
+    "pauta": 41,
+    "fonteLivre": 19,
+    "confirmadas": 3,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 8
+    "semFonte": 4
   },
   "fontes": {
     "checadas": 31,
-    "responderam": 24,
+    "responderam": 25,
     "entregando": 11,
-    "itens": 63,
+    "itens": 60,
     "lista": [
-      {
-        "tipo": "pauta",
-        "id": "folhamundo",
-        "nome": "Folha Mundo",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
       {
         "tipo": "resgate",
         "id": "euronews",
@@ -46,9 +37,18 @@
       },
       {
         "tipo": "pauta",
+        "id": "folhamundo",
+        "nome": "Folha Mundo",
+        "itens": 11,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 8,
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -57,7 +57,7 @@
         "tipo": "pauta",
         "id": "rfi",
         "nome": "RFI Brasil",
-        "itens": 7,
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,16 +66,7 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
-        "itens": 4,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
-        "itens": 2,
+        "itens": 3,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -102,6 +93,15 @@
         "tipo": "livre",
         "id": "conversation",
         "nome": "The Conversation",
+        "itens": 1,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
         "itens": 1,
         "ok": true,
         "respondeu": true,
@@ -154,21 +154,12 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
-      },
-      {
-        "tipo": "livre",
         "id": "wikinews-es",
         "nome": "Wikinoticias",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "HTTP 429"
       },
       {
         "tipo": "livre",
@@ -176,8 +167,17 @@
         "nome": "SciDev.Net",
         "itens": 0,
         "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
         "respondeu": false,
-        "erro": "HTTP 415"
+        "erro": "HTTP 404"
       },
       {
         "tipo": "livre",
@@ -235,15 +235,6 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "unicef-br",
         "nome": "Unicef",
         "itens": 0,
@@ -253,8 +244,26 @@
       },
       {
         "tipo": "livre",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
         "id": "oms-news",
         "nome": "OMS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -280,15 +289,6 @@
       },
       {
         "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
         "id": "voa-pt",
         "nome": "Voz da América",
         "itens": 0,
@@ -303,21 +303,12 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Tempestades devastam capital da República Democrática do Congo e deixam mais de cem mortos",
-      "veiculo": "AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi",
+      "titulo": "Finlândia suspeita de nova violação de seu espaço aéreo por avião militar russo",
+      "veiculo": "llmavoimat via AP",
       "editoria": "internacional",
-      "quentura": 2,
-      "tambemEm": [
-        "Folha Mundo",
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Ataque do Boko Haram mata 56 soldados e fere 145 no Chade",
-      "veiculo": "Euronews.com",
       "quentura": 1,
       "tambemEm": [
-        "g1 Mundo"
+        "Euronews.com"
       ]
     },
     {
@@ -330,7 +321,7 @@
       ]
     },
     {
-      "titulo": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
+      "titulo": "Influenciadora de 33 anos com milhões de seguidores é encontrada morta",
       "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 1,
@@ -339,39 +330,11 @@
       ]
     },
     {
-      "titulo": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
+      "titulo": "Finlândia aponta suspeita violação do espaço aéreo por avião militar russo",
+      "veiculo": "Euronews.com",
       "quentura": 1,
       "tambemEm": [
-        "Euronews.com"
-      ]
-    },
-    {
-      "titulo": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
-      "veiculo": "g1 Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "Folha Mundo"
-      ]
-    },
-    {
-      "titulo": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "g1 Mundo"
-      ]
-    },
-    {
-      "titulo": "Chuvas matam ao menos 115 na capital da República Democrática do Congo",
-      "veiculo": "Folha Mundo",
-      "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi"
+        "llmavoimat via AP"
       ]
     }
   ]
