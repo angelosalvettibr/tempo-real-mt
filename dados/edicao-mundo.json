@@ -1,21 +1,21 @@
 {
   "uf": "mundo",
   "estado": "Mundo",
-  "gerado": "2026-12-27T15:18:48.194Z",
+  "gerado": "2026-12-27T22:07:09.269Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 36,
-    "fonteLivre": 17,
-    "confirmadas": 0,
+    "pauta": 34,
+    "fonteLivre": 16,
+    "confirmadas": 1,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 4
+    "semFonte": 6
   },
   "fontes": {
-    "checadas": 30,
-    "responderam": 24,
-    "entregando": 9,
-    "itens": 53,
+    "checadas": 29,
+    "responderam": 22,
+    "entregando": 8,
+    "itens": 50,
     "lista": [
       {
         "tipo": "resgate",
@@ -39,7 +39,7 @@
         "tipo": "pauta",
         "id": "folhamundo",
         "nome": "Folha Mundo",
-        "itens": 10,
+        "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -48,16 +48,7 @@
         "tipo": "pauta",
         "id": "bbcbrasil",
         "nome": "BBC Brasil",
-        "itens": 8,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "rfi",
-        "nome": "RFI Brasil",
-        "itens": 4,
+        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -66,6 +57,15 @@
         "tipo": "pauta",
         "id": "g1mundo",
         "nome": "g1 Mundo",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "ab-inter",
+        "nome": "Agência Brasil",
         "itens": 2,
         "ok": true,
         "respondeu": true,
@@ -81,18 +81,9 @@
         "erro": null
       },
       {
-        "tipo": "livre",
-        "id": "nasa",
-        "nome": "NASA",
-        "itens": 2,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "ab-inter",
-        "nome": "Agência Brasil",
+        "tipo": "pauta",
+        "id": "rfi",
+        "nome": "RFI Brasil",
         "itens": 1,
         "ok": true,
         "respondeu": true,
@@ -118,8 +109,8 @@
       },
       {
         "tipo": "livre",
-        "id": "onu",
-        "nome": "ONU News",
+        "id": "conversation",
+        "nome": "The Conversation",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -127,8 +118,8 @@
       },
       {
         "tipo": "livre",
-        "id": "conversation",
-        "nome": "The Conversation",
+        "id": "onu",
+        "nome": "ONU News",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -154,8 +145,8 @@
       },
       {
         "tipo": "livre",
-        "id": "wikinews-es",
-        "nome": "Wikinoticias",
+        "id": "nasa",
+        "nome": "NASA",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -163,12 +154,12 @@
       },
       {
         "tipo": "livre",
-        "id": "eeas-pt",
-        "nome": "Serviço Diplomático da UE",
+        "id": "wikinews-es",
+        "nome": "Wikinoticias",
         "itens": 0,
         "ok": false,
         "respondeu": false,
-        "erro": "HTTP 404"
+        "erro": "HTTP 429"
       },
       {
         "tipo": "livre",
@@ -190,8 +181,17 @@
       },
       {
         "tipo": "livre",
-        "id": "irini-news",
-        "nome": "Operação EUNAVFOR MED Irini",
+        "id": "eeas-pt",
+        "nome": "Serviço Diplomático da UE",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "livre",
+        "id": "oms-news",
+        "nome": "OMS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -208,8 +208,8 @@
       },
       {
         "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
+        "id": "irini-news",
+        "nome": "Operação EUNAVFOR MED Irini",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -244,8 +244,17 @@
       },
       {
         "tipo": "livre",
-        "id": "oms-news",
-        "nome": "OMS",
+        "id": "unicef-br",
+        "nome": "Unicef",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "livre",
+        "id": "usgs",
+        "nome": "USGS",
         "itens": 0,
         "ok": false,
         "respondeu": true,
@@ -268,24 +277,6 @@
         "ok": false,
         "respondeu": true,
         "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "usgs",
-        "nome": "USGS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "livre",
-        "id": "unicef-br",
-        "nome": "Unicef",
-        "itens": 0,
-        "ok": false,
-        "respondeu": true,
-        "erro": null
       }
     ]
   },
@@ -294,25 +285,16 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
-      "veiculo": "g1 Mundo",
+      "titulo": "Atleta Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
+      "veiculo": "Folha Mundo",
       "editoria": "internacional",
-      "quentura": 1,
-      "tambemEm": [
-        "BBC Brasil"
-      ]
-    },
-    {
-      "titulo": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
-      "veiculo": "BBC Brasil",
-      "editoria": "internacional",
-      "quentura": 1,
+      "quentura": 2,
       "tambemEm": [
         "g1 Mundo"
       ]
     },
     {
-      "titulo": "República Dominicana e EUA apreendem navio que levava combustível para Cuba",
+      "titulo": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
       "veiculo": "Folha Mundo",
       "editoria": "internacional",
       "quentura": 1,
@@ -321,7 +303,34 @@
       ]
     },
     {
-      "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
+      "titulo": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "BBC Brasil"
+      ]
+    },
+    {
+      "titulo": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
+      "veiculo": "g1 Mundo",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "Folha Mundo"
+      ]
+    },
+    {
+      "titulo": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+      "veiculo": "BBC Brasil",
+      "editoria": "internacional",
+      "quentura": 1,
+      "tambemEm": [
+        "g1 Mundo"
+      ]
+    },
+    {
+      "titulo": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África (e o que eles não contam)",
       "veiculo": "BBC Brasil",
       "editoria": "internacional",
       "quentura": 1,
