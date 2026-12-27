@@ -1,22 +1,31 @@
 {
   "uf": "rj",
   "estado": "Rio de Janeiro",
-  "gerado": "2026-12-27T01:29:37.137Z",
+  "gerado": "2026-12-27T15:23:39.284Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 209,
-    "fonteLivre": 34,
-    "confirmadas": 8,
+    "pauta": 204,
+    "fonteLivre": 38,
+    "confirmadas": 14,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 186
+    "semFonte": 179
   },
   "fontes": {
     "checadas": 50,
     "responderam": 28,
     "entregando": 23,
-    "itens": 243,
+    "itens": 242,
     "lista": [
+      {
+        "tipo": "assessoria",
+        "id": "voltaredonda",
+        "nome": "Prefeitura de Volta Redonda",
+        "itens": 15,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "assessoria",
         "id": "firjan",
@@ -82,26 +91,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rj-novaiguacu",
-        "nome": "Nova Iguaçu",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gn-rj-angradosre",
-        "nome": "Angra dos Reis",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gn-rj-camposdosg",
-        "nome": "Campos dos Goytacazes",
+        "id": "gn-rj-voltaredon",
+        "nome": "Volta Redonda",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -118,6 +109,15 @@
       },
       {
         "tipo": "pauta",
+        "id": "gn-rj-angradosre",
+        "nome": "Angra dos Reis",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
         "id": "gn-rj-macae",
         "nome": "Macaé",
         "itens": 12,
@@ -126,18 +126,18 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "gn-rj-voltaredon",
-        "nome": "Volta Redonda",
-        "itens": 11,
+        "tipo": "resgate",
+        "id": "diariodorio",
+        "nome": "Diário do Rio",
+        "itens": 12,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "assessoria",
-        "id": "voltaredonda",
-        "nome": "Prefeitura de Volta Redonda",
+        "tipo": "pauta",
+        "id": "gn-rj-novaiguacu",
+        "nome": "Nova Iguaçu",
         "itens": 11,
         "ok": true,
         "respondeu": true,
@@ -154,15 +154,6 @@
       },
       {
         "tipo": "pauta",
-        "id": "tupi",
-        "nome": "Super Rádio Tupi",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "pauta",
         "id": "tribpetro",
         "nome": "Tribuna de Petrópolis",
         "itens": 10,
@@ -172,17 +163,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rj-resende",
-        "nome": "Resende",
-        "itens": 10,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "resgate",
-        "id": "diariodorio",
-        "nome": "Diário do Rio",
+        "id": "tupi",
+        "nome": "Super Rádio Tupi",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -190,9 +172,9 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rj-buzios",
-        "nome": "Búzios",
-        "itens": 8,
+        "id": "gn-rj-camposdosg",
+        "nome": "Campos dos Goytacazes",
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -207,10 +189,28 @@
         "erro": null
       },
       {
+        "tipo": "pauta",
+        "id": "gn-rj-resende",
+        "nome": "Resende",
+        "itens": 8,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "assessoria",
         "id": "prefrio",
         "nome": "Prefeitura do Rio",
         "itens": 6,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "gn-rj-buzios",
+        "nome": "Búzios",
+        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -262,21 +262,21 @@
       },
       {
         "tipo": "pauta",
-        "id": "diariodorio",
-        "nome": "Diário do Rio",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 403"
-      },
-      {
-        "tipo": "pauta",
         "id": "bandrio",
         "nome": "Band Rio",
         "itens": 0,
         "ok": false,
         "respondeu": false,
         "erro": "fetch failed"
+      },
+      {
+        "tipo": "pauta",
+        "id": "diariodorio",
+        "nome": "Diário do Rio",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 403"
       },
       {
         "tipo": "resgate",
@@ -298,6 +298,15 @@
       },
       {
         "tipo": "assessoria",
+        "id": "tjrj",
+        "nome": "TJRJ",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
+      },
+      {
+        "tipo": "assessoria",
         "id": "alerj",
         "nome": "Alerj",
         "itens": 0,
@@ -309,15 +318,6 @@
         "tipo": "assessoria",
         "id": "tce-rj",
         "nome": "TCE-RJ",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
-        "id": "tjrj",
-        "nome": "TJRJ",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -388,8 +388,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "cabofrio",
-        "nome": "Prefeitura de Cabo Frio",
+        "id": "caxias",
+        "nome": "Prefeitura de Duque de Caxias",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -397,8 +397,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "caxias",
-        "nome": "Prefeitura de Duque de Caxias",
+        "id": "cabofrio",
+        "nome": "Prefeitura de Cabo Frio",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -487,199 +487,199 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Guarda São Gonçalo: provas em 24 de janeiro",
-      "veiculo": "Monster Concursos",
-      "editoria": "regional",
-      "quentura": 17,
-      "tambemEm": [
-        "O Gonçalense",
-        "O São Gonçalo",
-        "Prefeitura de São Gonçalo"
-      ]
-    },
-    {
-      "titulo": "Guarda São Gonçalo: provas em 24 de janeiro",
-      "veiculo": "Monster Concursos",
-      "editoria": "regional",
-      "quentura": 17,
-      "tambemEm": [
-        "O Gonçalense",
-        "O São Gonçalo",
-        "Prefeitura de São Gonçalo"
-      ]
-    },
-    {
-      "titulo": "Guarda São Gonçalo: provas em 24 de janeiro",
-      "veiculo": "Monster Concursos",
-      "editoria": "regional",
-      "quentura": 17,
-      "tambemEm": [
-        "O Gonçalense",
-        "O São Gonçalo",
-        "Prefeitura de São Gonçalo"
-      ]
-    },
-    {
-      "titulo": "Rio chega ao quarto dia sob nível de Calor 5",
-      "veiculo": "Tribuna do Sertão",
-      "editoria": "regional",
-      "quentura": 14,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
       "titulo": "Rio de Janeiro permanece em nível de Calor 5 pelo quarto dia consecutivo",
       "veiculo": "CartaCapital",
-      "editoria": "regional",
-      "quentura": 14,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
-      "titulo": "Rio de Janeiro permanece em nível de Calor 5 pelo quarto dia consecutivo",
-      "veiculo": "CartaCapital",
-      "editoria": "regional",
-      "quentura": 14,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
-      "titulo": "Rio mantém nível Calor 5 e prefeitura alerta para estresse térmico",
-      "veiculo": "Blog do Esmael",
-      "editoria": "regional",
-      "quentura": 13,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
-      "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-      "veiculo": "O São Gonçalo",
       "editoria": "regional",
       "quentura": 11,
       "tambemEm": [
-        "Super Rádio Tupi",
-        "Tribuna de Petrópolis",
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
+      ]
+    },
+    {
+      "titulo": "Rio de Janeiro permanece em nível de Calor 5 pelo quarto dia consecutivo",
+      "veiculo": "CartaCapital",
+      "editoria": "regional",
+      "quentura": 11,
+      "tambemEm": [
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
+      ]
+    },
+    {
+      "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+      "veiculo": "Diário de Petrópolis",
+      "editoria": "regional",
+      "quentura": 10,
+      "tambemEm": [
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
+      ]
+    },
+    {
+      "titulo": "RIO ENFRENTA NESTE DOMINGO O QUINTO DIA EM ALERTA MÁXIMO DE CALOR",
+      "veiculo": "O Gonçalense",
+      "editoria": "regional",
+      "quentura": 10,
+      "tambemEm": [
+        "Agência Brasil",
+        "Gazeta News Guarulhos",
         "CartaCapital"
       ]
     },
     {
-      "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+      "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
       "veiculo": "São Gonçalo Agora",
-      "editoria": "regional",
-      "quentura": 11,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
-      "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-      "veiculo": "Agência Brasil",
-      "editoria": "regional",
-      "quentura": 11,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "Tribuna de Petrópolis"
-      ]
-    },
-    {
-      "titulo": "Rio de Janeiro enfrenta quarto dia seguido de calor extremo e registra 40°C",
-      "veiculo": "Times Brasil | CNBC",
-      "editoria": "regional",
-      "quentura": 10,
-      "tambemEm": [
-        "O São Gonçalo",
-        "Tribuna de Petrópolis",
-        "CartaCapital"
-      ]
-    },
-    {
-      "titulo": "Com temperatura elevada, cidade do Rio entra no quarto dia com nível de Calor 5",
-      "veiculo": "Tribuna de Petrópolis",
-      "editoria": "regional",
-      "quentura": 10,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "CartaCapital"
-      ]
-    },
-    {
-      "titulo": "Rio alcança 40,7 °C neste sábado e se mantém no nível 5 de calor por quatro dias seguidos",
-      "veiculo": "O GLOBO",
-      "editoria": "regional",
-      "quentura": 10,
-      "tambemEm": [
-        "Super Rádio Tupi",
-        "O São Gonçalo",
-        "CartaCapital"
-      ]
-    },
-    {
-      "titulo": "Calor no Rio chega a 40,7°C, e cidade completa quatro dias seguidos no nível 5",
-      "veiculo": "Super Rádio Tupi",
       "editoria": "regional",
       "quentura": 9,
       "tambemEm": [
-        "O São Gonçalo",
-        "Tribuna de Petrópolis",
-        "CartaCapital"
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
       ]
     },
     {
-      "titulo": "Rio registra 40°C neste sábado (26); onda de calor deve persistir até 1º de janeiro",
-      "veiculo": "Rádio Itatiaia",
+      "titulo": "Rio de Janeiro enfrenta quinto dia consecutivo de alerta máximo de calor",
+      "veiculo": "Gazeta News Guarulhos",
       "editoria": "regional",
-      "quentura": 8,
-      "tambemEm": [
-        "CartaCapital",
-        "Metrópoles",
-        "O GLOBO"
-      ]
-    },
-    {
-      "titulo": "Com previsão de 41°C e milhares de imóveis sem luz, Rio entra no quarto dia de Calor 5",
-      "veiculo": "Diário do Rio",
-      "quentura": 8,
-      "tambemEm": [
-        "O São Gonçalo",
-        "Tribuna de Petrópolis",
-        "CartaCapital"
-      ]
-    },
-    {
-      "titulo": "São Gonçalo apoia 18 atletas e realiza Jogos Escolares em 2026",
-      "veiculo": "O Fluminense",
-      "editoria": "regional",
-      "quentura": 7,
+      "quentura": 9,
       "tambemEm": [
         "O Gonçalense",
-        "Monster Concursos"
+        "Agência Brasil",
+        "CartaCapital"
+      ]
+    },
+    {
+      "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+      "veiculo": "Agência Brasil",
+      "editoria": "regional",
+      "quentura": 9,
+      "tambemEm": [
+        "O Gonçalense",
+        "Gazeta News Guarulhos",
+        "CartaCapital"
+      ]
+    },
+    {
+      "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+      "veiculo": "Agência Brasil",
+      "editoria": "regional",
+      "quentura": 9,
+      "tambemEm": [
+        "O Gonçalense",
+        "Gazeta News Guarulhos",
+        "CartaCapital"
       ]
     },
     {
       "titulo": "Rio de Janeiro registra 40°C e segue em alerta máximo para calor extremo",
       "veiculo": "SBT News",
       "editoria": "regional",
+      "quentura": 9,
+      "tambemEm": [
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
+      ]
+    },
+    {
+      "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+      "veiculo": "São Gonçalo Agora",
+      "editoria": "regional",
+      "quentura": 9,
+      "tambemEm": [
+        "O Gonçalense",
+        "Agência Brasil",
+        "Gazeta News Guarulhos"
+      ]
+    },
+    {
+      "titulo": "Veja previsão do tempo para o Rio de Janeiro neste domingo (27)",
+      "veiculo": "Rádio Itatiaia",
+      "editoria": "regional",
       "quentura": 7,
       "tambemEm": [
+        "O Gonçalense",
+        "Agência Brasil",
+        "Metrópoles"
+      ]
+    },
+    {
+      "titulo": "Centro de Imagens de São Gonçalo chega a mais de 2,6 milhões de atendimentos",
+      "veiculo": "Prefeitura de São Gonçalo",
+      "editoria": "regional",
+      "quentura": 5,
+      "tambemEm": [
+        "Diário do Rio",
+        "O Dia"
+      ]
+    },
+    {
+      "titulo": "São Paulo bate recorde de calor no ano e Rio de Janeiro atinge 40°C",
+      "veiculo": "Brasil 247",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
         "CartaCapital",
-        "Blog do Esmael",
-        "Instagram"
+        "SBT News",
+        "Metrópoles"
+      ]
+    },
+    {
+      "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5 - O São Gonçalo",
+      "veiculo": "O São Gonçalo",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "CartaCapital",
+        "São Gonçalo Agora",
+        "Diário do Rio"
+      ]
+    },
+    {
+      "titulo": "Com previsão de 41°C e milhares de imóveis sem luz, Rio entra no quarto dia de Calor 5",
+      "veiculo": "Diário do Rio",
+      "quentura": 4,
+      "tambemEm": [
+        "CartaCapital",
+        "O São Gonçalo",
+        "São Gonçalo Agora"
+      ]
+    },
+    {
+      "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+      "veiculo": "O São Gonçalo",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "Agência Brasil",
+        "Diário de Petrópolis",
+        "Jornal Correio do Brasil"
+      ]
+    },
+    {
+      "titulo": "Réveillon em Icaraí: faltam 4 dias e previsão indica virada sem chuva e calor perto de 40°C em Niterói; veja horários dos shows",
+      "veiculo": "ABIH-RJ",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "A Tribuna RJ",
+        "Sopa Cultural",
+        "GCMais"
+      ]
+    },
+    {
+      "titulo": "Campo de Marte volta a ter voos comerciais após 90 anos, com rota da Azul para Angra dos Reis e conexão no Rio",
+      "veiculo": "Times Brasil | CNBC",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "Monster Concursos",
+        "Exame",
+        "BPMoney"
       ]
     }
   ]
