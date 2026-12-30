@@ -1,21 +1,21 @@
 {
   "uf": "rs",
   "estado": "Rio Grande do Sul",
-  "gerado": "2026-12-30T16:31:08.211Z",
+  "gerado": "2026-12-30T23:37:57.564Z",
   "modelo": "(nenhum)",
   "numeros": {
     "pauta": 129,
-    "fonteLivre": 59,
-    "confirmadas": 14,
+    "fonteLivre": 48,
+    "confirmadas": 16,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 95
+    "semFonte": 75
   },
   "fontes": {
     "checadas": 42,
-    "responderam": 23,
-    "entregando": 20,
-    "itens": 188,
+    "responderam": 22,
+    "entregando": 19,
+    "itens": 177,
     "lista": [
       {
         "tipo": "pauta",
@@ -37,8 +37,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs-portoalegr",
-        "nome": "Porto Alegre",
+        "id": "gn-rs-caxiasdosu",
+        "nome": "Caxias do Sul",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -46,8 +46,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "gn-rs-caxiasdosu",
-        "nome": "Caxias do Sul",
+        "id": "gn-rs-portoalegr",
+        "nome": "Porto Alegre",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -118,8 +118,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "poa",
-        "nome": "Prefeitura de Porto Alegre",
+        "id": "defesacivil-rs",
+        "nome": "Defesa Civil do RS",
         "itens": 10,
         "ok": true,
         "respondeu": true,
@@ -127,27 +127,9 @@
       },
       {
         "tipo": "assessoria",
-        "id": "defesacivil-rs",
-        "nome": "Defesa Civil do RS",
+        "id": "poa",
+        "nome": "Prefeitura de Porto Alegre",
         "itens": 9,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "ssp-rs",
-        "nome": "Secretaria de Segurança do RS",
-        "itens": 8,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "saude-rs",
-        "nome": "Secretaria de Saúde do RS",
-        "itens": 7,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -172,17 +154,17 @@
       },
       {
         "tipo": "assessoria",
-        "id": "educacao-rs",
-        "nome": "Secretaria de Educação do RS",
-        "itens": 5,
+        "id": "saude-rs",
+        "nome": "Secretaria de Saúde do RS",
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "assessoria",
-        "id": "gov-rs",
-        "nome": "Governo do RS",
+        "id": "educacao-rs",
+        "nome": "Secretaria de Educação do RS",
         "itens": 4,
         "ok": true,
         "respondeu": true,
@@ -198,6 +180,15 @@
         "erro": null
       },
       {
+        "tipo": "assessoria",
+        "id": "ssp-rs",
+        "nome": "Secretaria de Segurança do RS",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "pauta",
         "id": "jc",
         "nome": "Jornal do Comércio",
@@ -205,15 +196,6 @@
         "ok": false,
         "respondeu": true,
         "erro": null
-      },
-      {
-        "tipo": "pauta",
-        "id": "gzh",
-        "nome": "GZH",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "HTTP 404"
       },
       {
         "tipo": "pauta",
@@ -235,12 +217,30 @@
       },
       {
         "tipo": "pauta",
+        "id": "gzh",
+        "nome": "GZH",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 404"
+      },
+      {
+        "tipo": "pauta",
         "id": "brasil247rs",
         "nome": "Portal do Estado",
         "itens": 0,
         "ok": false,
         "respondeu": false,
         "erro": "HTTP 404"
+      },
+      {
+        "tipo": "resgate",
+        "id": "brasil247rs",
+        "nome": "Portal do Estado",
+        "itens": 0,
+        "ok": false,
+        "respondeu": true,
+        "erro": null
       },
       {
         "tipo": "resgate",
@@ -252,13 +252,13 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "brasil247rs",
-        "nome": "Portal do Estado",
+        "tipo": "assessoria",
+        "id": "gov-rs",
+        "nome": "Governo do RS",
         "itens": 0,
         "ok": false,
-        "respondeu": true,
-        "erro": null
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
       },
       {
         "tipo": "assessoria",
@@ -411,24 +411,24 @@
   "circulando": [],
   "pautas": [
     {
-      "titulo": "Confira a previsão do tempo para esta quarta-feira",
-      "veiculo": "GZH",
-      "quentura": 12,
+      "titulo": "Defesa Civil emite alerta vermelho para tempestade em Porto Alegre e Região Metropolitana; confira a previsão do tempo",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 9,
       "tambemEm": [
-        "g1 RS",
-        "Fatos de Mato Grosso",
-        "Defesa Civil - SC"
+        "Sul21",
+        "GZH",
+        "Tribuna do Sertão"
       ]
     },
     {
-      "titulo": "Grêmio e Prefeitura de Porto Alegre assinam acordo para demolição do Estádio Olímpico",
-      "veiculo": "Bahia Notícias",
-      "editoria": "regional",
-      "quentura": 8,
+      "titulo": "Tempestade derruba palco do Réveillon de Porto Alegre no Harmonia",
+      "veiculo": "Correio do Povo",
+      "quentura": 7,
       "tambemEm": [
         "g1 RS",
-        "Correio do Povo",
-        "TV Sim Brasil"
+        "GZH",
+        "Portal do Estado do Rio Grande do Sul"
       ]
     },
     {
@@ -437,44 +437,43 @@
       "editoria": "regional",
       "quentura": 7,
       "tambemEm": [
-        "GZH",
-        "Bahia Notícias",
-        "Brasil de Fato"
-      ]
-    },
-    {
-      "titulo": "Melo anuncia mudanças no secretariado da prefeitura de Porto Alegre",
-      "veiculo": "Correio do Povo",
-      "editoria": "regional",
-      "quentura": 7,
-      "tambemEm": [
-        "GZH",
-        "Bahia Notícias",
-        "Brasil de Fato"
-      ]
-    },
-    {
-      "titulo": "Carolina Scarparo será a nova secretária de Planejamento de Porto Alegre",
-      "veiculo": "Jornal do Comércio",
-      "editoria": "regional",
-      "quentura": 7,
-      "tambemEm": [
-        "Correio do Povo",
+        "g1 RS",
         "GZH"
       ]
     },
     {
-      "titulo": "Morre goleiro do Santos: repórter relata comoção após acidente com Diógenes em Búzios | Timeline",
-      "veiculo": "GZH",
-      "quentura": 5,
+      "titulo": "Melo anuncia mudanças no secretariado da prefeitura de Porto Alegre",
+      "veiculo": "Correio do Povo",
+      "editoria": "regional",
+      "quentura": 7,
       "tambemEm": [
-        "Sul21",
+        "g1 RS",
+        "GZH"
+      ]
+    },
+    {
+      "titulo": "Após temporal, prefeitura de Porto Alegre decide cancelar Réveillon",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "g1 RS",
         "Correio do Povo"
       ]
     },
     {
-      "titulo": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
-      "veiculo": "Sul21",
+      "titulo": "Após temporal, prefeitura de Porto Alegre decide cancelar Réveillon",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "g1 RS",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
+      "veiculo": "g1 RS",
       "editoria": "regional",
       "quentura": 5,
       "tambemEm": [
@@ -483,122 +482,109 @@
       ]
     },
     {
-      "titulo": "Jacaré é resgatado em condomínio de Santa Maria",
-      "veiculo": "GZH",
-      "quentura": 4,
+      "titulo": "Forte temporal atinge Canoas e deixa moradores sem energia elétrica",
+      "veiculo": "Agência GBC",
+      "editoria": "regional",
+      "quentura": 3,
       "tambemEm": [
-        "Real News",
-        "Claudemir Pereira",
+        "Instagram",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "O prefeito Airton Souza assinou a notificação da comissão processante na manhã desta quarta-feira (30). O político, que está afastado de suas funções na Prefeitura de Canoas por seis meses, terá 10 dias para se defender na Câmara de Vereadores. Os rum",
+      "veiculo": "Instagram",
+      "editoria": "regional",
+      "quentura": 3,
+      "tambemEm": [
+        "Timoneiro",
+        "Notícias da Aldeia",
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Melo confirma troca na Transparência e conclui reforma do secretariado na prefeitura",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Melo confirma troca na Transparência e conclui reforma do secretariado na prefeitura",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Santa Maria das Barreiras - PA abre processo seletivo com 12 vagas e cadastro reserva",
+      "veiculo": "PCI Concursos",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Qconcursos Folha Dirigida"
+      ]
+    },
+    {
+      "titulo": "Cobertura de galpão cai sobre quatro pessoas e deixa um óbito no interior do RS; temporais no estado já deixam duas mortes nesta quarta",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Sul21",
+        "Sul 21"
+      ]
+    },
+    {
+      "titulo": "Câmara de Porto Alegre devolve R$ 27 milhões à prefeitura e sugere investimentos à população de rua e ao Carnaval",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Câmara de Porto Alegre devolve R$ 27 milhões à prefeitura e sugere investimentos à população de rua e ao Carnaval",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Correio do Povo"
+      ]
+    },
+    {
+      "titulo": "Mulher morre atingida por queda de árvore durante temporal no RS",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 2,
+      "tambemEm": [
+        "Instagram",
         "Diário de Santa Maria"
       ]
     },
     {
-      "titulo": "Servidora de carreira do Estado será a secretária de Planejamento de Porto Alegre",
-      "veiculo": "GZH",
+      "titulo": "Temporal com fortes rajadas de vento causa queda de árvores em pontos de Santa Maria; Faixa Nova é liberada após bloqueio",
+      "veiculo": "Diário de Santa Maria",
       "editoria": "regional",
-      "quentura": 4,
+      "quentura": 2,
       "tambemEm": [
-        "Correio do Povo",
-        "Bahia Notícias",
-        "Jornal do Comércio"
-      ]
-    },
-    {
-      "titulo": "Servidora de carreira do Estado será a secretária de Planejamento de Porto Alegre",
-      "veiculo": "GZH",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Correio do Povo",
-        "Bahia Notícias",
-        "Jornal do Comércio"
-      ]
-    },
-    {
-      "titulo": "Prazo para pagar IPVA 2027 com desconto máximo no RS termina nesta quarta-feira (30)",
-      "veiculo": "g1 RS",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "GZH",
-        "Fatos de Mato Grosso",
+        "g1 RS",
         "Correio do Povo"
       ]
     },
     {
-      "titulo": "Grêmio assina acordo para demolir o Olímpico até dezembro de 2027",
-      "veiculo": "TV Sim Brasil",
+      "titulo": "Airton Souza é notificado oficialmente pela comissão processante de impeachment",
+      "veiculo": "Timoneiro",
       "editoria": "regional",
-      "quentura": 4,
+      "quentura": 2,
       "tambemEm": [
-        "g1 RS",
-        "Bahia Notícias",
-        "ge"
-      ]
-    },
-    {
-      "titulo": "O adeus ao Olímpico: acordo acerta demolição do histórico estádio do Grêmio após 70 anos",
-      "veiculo": "g1 RS",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Bahia Notícias",
-        "TV Sim Brasil",
-        "ge"
-      ]
-    },
-    {
-      "titulo": "O adeus ao Olímpico: acordo acerta demolição do histórico estádio do Grêmio após 70 anos",
-      "veiculo": "G1",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "g1 RS",
-        "Bahia Notícias",
-        "TV Sim Brasil"
-      ]
-    },
-    {
-      "titulo": "RS tem alerta de chuva forte e vendavais nesta quarta-feira",
-      "veiculo": "Correio do Povo",
-      "quentura": 4,
-      "tambemEm": [
-        "g1 RS",
-        "Defesa Civil - SC",
-        "Prefeitura de Aracaju"
-      ]
-    },
-    {
-      "titulo": "Grêmio, prefeitura e empresas assinam acordo para demolição do estádio Olímpico",
-      "veiculo": "ge",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "g1 RS",
-        "Bahia Notícias",
-        "TV Sim Brasil"
-      ]
-    },
-    {
-      "titulo": "Prefeitura de Sorriso orienta adesão a descontos no ISS até esta quarta-feira (30)",
-      "veiculo": "Fatos de Mato Grosso",
-      "editoria": "regional",
-      "quentura": 3,
-      "tambemEm": [
-        "g1 RS",
-        "Prefeitura de Aracaju",
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Saiba quais serviços de limpeza a Prefeitura realizará nesta quarta-feira, 30",
-      "veiculo": "Prefeitura de Aracaju",
-      "editoria": "regional",
-      "quentura": 3,
-      "tambemEm": [
-        "Fatos de Mato Grosso",
-        "Correio do Povo",
-        "GZH"
+        "Instagram",
+        "Notícias da Aldeia"
       ]
     }
   ]
