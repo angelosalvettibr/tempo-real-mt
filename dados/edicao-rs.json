@@ -1,26 +1,44 @@
 {
   "uf": "rs",
   "estado": "Rio Grande do Sul",
-  "gerado": "2026-12-31T16:23:46.926Z",
+  "gerado": "2026-12-31T23:31:42.791Z",
   "modelo": "(nenhum)",
   "numeros": {
-    "pauta": 129,
-    "fonteLivre": 47,
-    "confirmadas": 13,
+    "pauta": 130,
+    "fonteLivre": 64,
+    "confirmadas": 18,
     "publicadas": 0,
     "resgatadas": 0,
-    "semFonte": 88
+    "semFonte": 64
   },
   "fontes": {
-    "checadas": 42,
-    "responderam": 22,
-    "entregando": 19,
-    "itens": 176,
+    "checadas": 43,
+    "responderam": 24,
+    "entregando": 21,
+    "itens": 194,
     "lista": [
+      {
+        "tipo": "assessoria",
+        "id": "camara-caxias",
+        "nome": "Câmara de Caxias do Sul",
+        "itens": 15,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
       {
         "tipo": "pauta",
         "id": "g1rs",
         "nome": "g1 RS",
+        "itens": 12,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "pauta",
+        "id": "gn-rs-caxiasdosu",
+        "nome": "Caxias do Sul",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -72,9 +90,9 @@
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "gn-rs-santamaria",
-        "nome": "Santa Maria",
+        "tipo": "resgate",
+        "id": "sul21",
+        "nome": "Sul21",
         "itens": 12,
         "ok": true,
         "respondeu": true,
@@ -90,28 +108,19 @@
         "erro": null
       },
       {
-        "tipo": "resgate",
-        "id": "gzh",
-        "nome": "GZH",
-        "itens": 12,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
         "tipo": "pauta",
-        "id": "gn-rs-caxiasdosu",
-        "nome": "Caxias do Sul",
+        "id": "gn-rs-santamaria",
+        "nome": "Santa Maria",
         "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
-        "tipo": "pauta",
-        "id": "sul21",
-        "nome": "Sul21",
-        "itens": 10,
+        "tipo": "resgate",
+        "id": "gzh",
+        "nome": "GZH",
+        "itens": 11,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -127,18 +136,18 @@
       },
       {
         "tipo": "assessoria",
-        "id": "ssp-rs",
-        "nome": "Secretaria de Segurança do RS",
-        "itens": 8,
+        "id": "defesacivil-rs",
+        "nome": "Defesa Civil do RS",
+        "itens": 10,
         "ok": true,
         "respondeu": true,
         "erro": null
       },
       {
         "tipo": "assessoria",
-        "id": "sema-rs",
-        "nome": "Sema-RS",
-        "itens": 7,
+        "id": "pc-rs",
+        "nome": "Polícia Civil do RS",
+        "itens": 6,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -148,15 +157,6 @@
         "id": "saude-rs",
         "nome": "Secretaria de Saúde do RS",
         "itens": 6,
-        "ok": true,
-        "respondeu": true,
-        "erro": null
-      },
-      {
-        "tipo": "assessoria",
-        "id": "seapi-rs",
-        "nome": "Agricultura RS",
-        "itens": 5,
         "ok": true,
         "respondeu": true,
         "erro": null
@@ -189,6 +189,24 @@
         "erro": null
       },
       {
+        "tipo": "assessoria",
+        "id": "ssp-rs",
+        "nome": "Secretaria de Segurança do RS",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
+        "tipo": "assessoria",
+        "id": "sema-rs",
+        "nome": "Sema-RS",
+        "itens": 3,
+        "ok": true,
+        "respondeu": true,
+        "erro": null
+      },
+      {
         "tipo": "pauta",
         "id": "jc",
         "nome": "Jornal do Comércio",
@@ -208,8 +226,17 @@
       },
       {
         "tipo": "pauta",
-        "id": "gzh",
-        "nome": "GZH",
+        "id": "sul21",
+        "nome": "Sul21",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "HTTP 403"
+      },
+      {
+        "tipo": "pauta",
+        "id": "correiodopovo",
+        "nome": "Correio do Povo",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -217,8 +244,8 @@
       },
       {
         "tipo": "pauta",
-        "id": "correiodopovo",
-        "nome": "Correio do Povo",
+        "id": "gzh",
+        "nome": "GZH",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -316,6 +343,15 @@
       },
       {
         "tipo": "assessoria",
+        "id": "seapi-rs",
+        "nome": "Agricultura RS",
+        "itens": 0,
+        "ok": false,
+        "respondeu": false,
+        "erro": "sem pagina nem sitemap"
+      },
+      {
+        "tipo": "assessoria",
         "id": "emater",
         "nome": "Emater",
         "itens": 0,
@@ -325,26 +361,8 @@
       },
       {
         "tipo": "assessoria",
-        "id": "pc-rs",
-        "nome": "Polícia Civil do RS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
         "id": "bombeiros-rs",
         "nome": "Corpo de Bombeiros do RS",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
-        "id": "defesacivil-rs",
-        "nome": "Defesa Civil do RS",
         "itens": 0,
         "ok": false,
         "respondeu": false,
@@ -379,15 +397,6 @@
       },
       {
         "tipo": "assessoria",
-        "id": "camara-caxias",
-        "nome": "Câmara de Caxias do Sul",
-        "itens": 0,
-        "ok": false,
-        "respondeu": false,
-        "erro": "sem pagina nem sitemap"
-      },
-      {
-        "tipo": "assessoria",
         "id": "santoangelo",
         "nome": "Prefeitura de Santo Ângelo",
         "itens": 0,
@@ -413,94 +422,151 @@
     {
       "titulo": "Tempestade derruba palco do Réveillon de Porto Alegre no Harmonia",
       "veiculo": "Correio do Povo",
-      "quentura": 11,
-      "tambemEm": [
-        "Sul21",
-        "CNN Brasil",
-        "Diário do Poder"
-      ]
-    },
-    {
-      "titulo": "Temporal destrói palco e shows de Réveillon em Porto Alegre são transferidos para domingo (3)",
-      "veiculo": "Sul21",
-      "editoria": "regional",
-      "quentura": 10,
-      "tambemEm": [
-        "Diário do Poder",
-        "UOL Notícias",
-        "GZH"
-      ]
-    },
-    {
-      "titulo": "Após temporal, prefeitura de Porto Alegre transfere festa de Réveillon no Parque Maurício Sirotsky Sobrinho para domingo",
-      "veiculo": "GZH",
-      "editoria": "regional",
-      "quentura": 10,
-      "tambemEm": [
-        "Sul21",
-        "Diário do Poder",
-        "UOL Notícias"
-      ]
-    },
-    {
-      "titulo": "Melo cancela Réveillon em Porto Alegre após queda de palco no Parque Harmonia",
-      "veiculo": "Correio do Povo",
-      "quentura": 9,
-      "tambemEm": [
-        "Sul21",
-        "CNN Brasil",
-        "Diário do Poder"
-      ]
-    },
-    {
-      "titulo": "Previsão do tempo para o Ano-Novo",
-      "veiculo": "GZH",
       "quentura": 8,
       "tambemEm": [
         "g1 RS",
-        "Instagram"
-      ]
-    },
-    {
-      "titulo": "Vento derruba portão de shopping sobre pedestres em Porto Alegre",
-      "veiculo": "GZH",
-      "quentura": 8,
-      "tambemEm": [
-        "Sul21",
-        "UOL Notícias",
-        "Poder360"
-      ]
-    },
-    {
-      "titulo": "Temporais atingem 63 cidades gaúchas e provocam estragos em Gramado e Canela",
-      "veiculo": "Folha de S.Paulo",
-      "editoria": "regional",
-      "quentura": 7,
-      "tambemEm": [
-        "Instagram",
-        "Facebook",
-        "Correio do Povo"
+        "CNN Brasil",
+        "Diário do Poder"
       ]
     },
     {
       "titulo": "Prefeitura de Porto Alegre do Norte - MT abre seleção para agentes de saúde",
       "veiculo": "PCI Concursos",
       "editoria": "regional",
-      "quentura": 7,
+      "quentura": 8,
       "tambemEm": [
-        "Diário do Poder",
-        "UOL Notícias",
-        "Qconcursos Folha Dirigida"
+        "g1 RS",
+        "Jornal do Comércio",
+        "Pleno.News"
+      ]
+    },
+    {
+      "titulo": "A Prefeitura de Canoas atualizou a situação após o temporal que atingiu a cidade nesta quarta-feira (30). Conforme a Defesa Civil, até o final da manhã desta quinta-feira (31), foram contabilizados 252 registros de ocorrências. Os bairros Igara, Harmonia, Ma",
+      "veiculo": "Instagram",
+      "editoria": "regional",
+      "quentura": 6,
+      "tambemEm": [
+        "Difusora",
+        "Rádio Solaris",
+        "Prefeitura de Pelotas"
+      ]
+    },
+    {
+      "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
+      "veiculo": "g1 RS",
+      "editoria": "regional",
+      "quentura": 5,
+      "tambemEm": [
+        "Instagram",
+        "Agora RS",
+        "abc+"
+      ]
+    },
+    {
+      "titulo": "Temporal danifica telhado de escolas, destrói casa e provoca queda de mais de 25 árvores em Caxias do Sul",
+      "veiculo": "GZH",
+      "editoria": "regional",
+      "quentura": 5,
+      "tambemEm": [
+        "Difusora",
+        "Correio do Povo",
+        "Rádio Caxias"
+      ]
+    },
+    {
+      "titulo": "Equipes da Prefeitura de Caxias do Sul atuam em regiões atingidas pelo temporal -",
+      "veiculo": "Difusora",
+      "editoria": "regional",
+      "quentura": 5,
+      "tambemEm": [
+        "GZH",
+        "Rádio Solaris",
+        "Rádio Caxias"
+      ]
+    },
+    {
+      "titulo": "Cheia do Rio Vacacaí atinge 243 imóveis e afeta mais de 200 pessoas no Passo do Verde em Santa Maria",
+      "veiculo": "Diário de Santa Maria",
+      "editoria": "regional",
+      "quentura": 5,
+      "tambemEm": [
+        "Agora RS",
+        "Jornal do Garcia",
+        "Paralelo 29"
+      ]
+    },
+    {
+      "titulo": "Temporal e cheia atingem 326 pessoas em Santa Maria",
+      "veiculo": "Real News",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "Diário de Santa Maria",
+        "Jornal do Garcia",
+        "Paralelo 29"
+      ]
+    },
+    {
+      "titulo": "Temporal de 80 km/h e cheia do Rio Vacacaí atingem 285 imóveis e deixam 326 afetados em Santa Maria",
+      "veiculo": "Paralelo 29",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "Agora RS",
+        "Diário de Santa Maria",
+        "Jornal do Garcia"
+      ]
+    },
+    {
+      "titulo": "195 mil pessoas são afetadas por temporais no RS",
+      "veiculo": "Sul 21",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "Instagram",
+        "O GLOBO"
+      ]
+    },
+    {
+      "titulo": "Previsão do tempo para o Ano-Novo",
+      "veiculo": "GZH",
+      "quentura": 4,
+      "tambemEm": [
+        "g1 RS",
+        "Real News",
+        "Secretaria da Agricultura, Pecuária, Produção Sustentável e Irrigação"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Porto Alegre do Norte MT abre processo seletivo com 18 vagas para agente comunitário de saúde",
+      "veiculo": "Qconcursos Folha Dirigida",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "Jornal do Comércio",
+        "Pleno.News",
+        "PCI Concursos"
+      ]
+    },
+    {
+      "titulo": "Prefeitura de Porto Alegre do Norte MT abre processo seletivo com 18 vagas para agente comunitário de saúde",
+      "veiculo": "Qconcursos Folha Dirigida",
+      "editoria": "regional",
+      "quentura": 4,
+      "tambemEm": [
+        "Jornal do Comércio",
+        "Pleno.News",
+        "PCI Concursos"
       ]
     },
     {
       "titulo": "O temporal desta quarta-feira (3) provocou estragos também em Nova Santa Rita. A força do vento causou destelhamentos, queda de árvores, bloqueios de vias e interrupções no fornecimento de energia elétrica. Conforme o levantamento atualizado pela Pr",
       "veiculo": "Instagram",
       "editoria": "regional",
-      "quentura": 7,
+      "quentura": 4,
       "tambemEm": [
-        "Folha de S.Paulo",
-        "Facebook",
+        "GZH",
+        "Rádio Caxias",
         "Notícias da Aldeia"
       ]
     },
@@ -508,95 +574,41 @@
       "titulo": "Temporal deixa dois mortos e 1 milhão de unidades sem luz no RS",
       "veiculo": "Agência Brasil",
       "editoria": "regional",
-      "quentura": 6,
+      "quentura": 3,
       "tambemEm": [
-        "Sul21",
-        "O GLOBO",
-        "Diário do Poder"
+        "Diário do Poder",
+        "O GLOBO"
       ]
     },
     {
-      "titulo": "Temporal deixa dois mortos e 1 milhão de unidades sem luz no RS",
-      "veiculo": "Agência Brasil",
-      "editoria": "regional",
-      "quentura": 6,
-      "tambemEm": [
-        "Sul21",
-        "O GLOBO",
-        "Diário do Poder"
-      ]
-    },
-    {
-      "titulo": "Estragos provocados pelo temporal em Gramado",
-      "veiculo": "GZH",
-      "quentura": 6,
-      "tambemEm": [
-        "Instagram",
-        "Folha de S.Paulo",
-        "Facebook"
-      ]
-    },
-    {
-      "titulo": "Rajadas de vento ultrapassam 107 km/h em Porto Alegre e causam queda de ao menos 20 árvores",
+      "titulo": "Vendaval e enchente provocaram transtornos para mais de 320 pessoas em Santa Maria",
       "veiculo": "Correio do Povo",
-      "quentura": 6,
+      "editoria": "regional",
+      "quentura": 3,
       "tambemEm": [
-        "Sul21",
-        "Poder360",
-        "Facebook"
+        "Diário de Santa Maria",
+        "Real News"
       ]
     },
     {
-      "titulo": "Temporal causa estragos no norte e noroeste do RS",
-      "veiculo": "GZH",
-      "quentura": 5,
+      "titulo": "Balanço pós-temporal registra 21 árvores cortadas nas zonas Norte e Leste de Caxias do Sul",
+      "veiculo": "Rádio Caxias",
+      "editoria": "regional",
+      "quentura": 3,
       "tambemEm": [
-        "Rádio Caxias",
-        "Folha de S.Paulo",
-        "Facebook"
+        "Difusora",
+        "GZH",
+        "Correio do Povo"
       ]
     },
     {
-      "titulo": "Zucco lamenta estragos provocados por temporais e manifesta solidariedade às vítimas no RS",
+      "titulo": "Vendaval causa queda de árvores em Caxias do Sul",
       "veiculo": "Correio do Povo",
-      "quentura": 5,
-      "tambemEm": [
-        "Folha de S.Paulo",
-        "Facebook",
-        "Instagram"
-      ]
-    },
-    {
-      "titulo": "Equipes da Prefeitura de Caxias do Sul atuam em regiões atingidas pelo temporal -",
-      "veiculo": "difusora973fm.com.br",
       "editoria": "regional",
-      "quentura": 4,
+      "quentura": 3,
       "tambemEm": [
-        "Rádio Solaris",
-        "Rádio Caxias",
-        "Gazeta do Povo"
-      ]
-    },
-    {
-      "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
-      "veiculo": "Agência Brasil",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Sul21",
-        "CNN Brasil",
-        "Sul 21"
-      ]
-    },
-    {
-      "titulo": "Chuvas no RS causam duas mortes e deixam 16 feridos",
-      "veiculo": "Agência Brasil",
-      "editoria": "regional",
-      "quentura": 4,
-      "tambemEm": [
-        "Sul21",
-        "CNN Brasil",
-        "Sul 21"
+        "GZH",
+        "Rádio Caxias"
       ]
     }
   ]
